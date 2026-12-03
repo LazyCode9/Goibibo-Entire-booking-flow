@@ -1,0 +1,42 @@
+[     641ms] [WARNING] The key "target-densitydpi" is not supported. @ https://www.goibibo.com/bus/:9
+[    1002ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.woff2?gi96q0:1
+[    1405ms] [LOG] __CLIENT__ true @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1405ms] [LOG] __DEV__ false @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1436ms] [LOG] AnalyticsSdk initialized @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1439ms] [LOG] @XDM enriching payload with keys 1 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1439ms] [LOG] @XDM enriching payload with keys {} {valid_exp_list: Array(0), honoured_exp_list: Array(0), variant_keys: Object} {lob: bus, lob_category: bus, navigation: forward, sub_lob: bus, page_name: landing} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1440ms] [LOG] @XDM enriching payload with keys 2 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1441ms] [LOG] @XDM Valibot Validation passed: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1441ms] [LOG] @XDM validation passed 3: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1518ms] Uncaught TypeError: window.pageSeen is not a function
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290159)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290175)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290203)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290207)
+[    1550ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1551ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1552ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1552ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1598ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.ttf?gi96q0:1
+[    1623ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.goibibo.com/manifest.json:1
+[    1623ms] [ERROR] Manifest fetch from https://www.goibibo.com/manifest.json failed, code 403 @ https://www.goibibo.com/bus/:410
+[    1631ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1634ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1659ms] Unexpected identifier 'Object'
+[    1730ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.woff?gi96q0:1
+[    1756ms] [LOG] false @ https://jsak.goibibo.com/adTech_v1.0/adScript/build/version-gi.min.js:1
+[    2167ms] [ERROR] Access to XMLHttpRequest at 'https://adorch.goibibo.com/ext/get/script/config' from origin 'https://www.goibibo.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.goibibo.com/bus/:1
+[    2167ms] [LOG] Error status  0 @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[    2167ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://adorch.goibibo.com/ext/get/script/config:1
+[    2323ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://userservice.goibibo.com/ext/web/desktop/user/details:1
+[    2359ms] Uncaught (in promise) Error: User Details API failed
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:839702)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:192725)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:189484)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:191434)
+    at wr (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:480700)
+    at i (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:480903)
+[    4795ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api2.branch.io/v1/open:1
+[    4796ms] [LOG] Error in API: URL - https://api2.branch.io/v1/open, Status - 400, Response - {"error":{"code":400,"message":"Invalid or missing app id, Branch key, or secret"}} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[    5473ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.goibibo.com/manifest.json:1
+[    5473ms] [ERROR] Manifest fetch from https://www.goibibo.com/manifest.json failed, code 403 @ https://www.goibibo.com/bus/:1

@@ -1,0 +1,3164 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: /
+        - list [ref=e9]:
+          - listitem [ref=e10] [cursor=pointer]:
+            - link "Flights" [ref=e11]:
+              - /url: /flights/
+          - listitem [ref=e15] [cursor=pointer]:
+            - link "Hotels" [ref=e16]:
+              - /url: /hotels/
+          - listitem [ref=e20] [cursor=pointer]:
+            - link "Trains" [ref=e21]:
+              - /url: /trains/
+          - listitem [ref=e25] [cursor=pointer]:
+            - link "Cabs" [ref=e26]:
+              - /url: /cars/
+          - listitem [ref=e30] [cursor=pointer]:
+            - link "Bus" [ref=e31]:
+              - /url: /bus/
+          - listitem [ref=e35] [cursor=pointer]:
+            - link "Holidays" [ref=e36]:
+              - /url: /giholidays/
+          - listitem [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: More
+        - generic [ref=e44]:
+          - link [ref=e45] [cursor=pointer]:
+            - /url: /travelhistory
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: Manage Booking
+              - paragraph [ref=e50]: My Trips
+          - generic [ref=e51]:
+            - generic [ref=e52] [cursor=pointer]
+            - list [ref=e54] [cursor=pointer]:
+              - listitem [ref=e55]: Manage Your Trips
+              - listitem [ref=e56]: Login / Signup
+              - listitem [ref=e57]: Exclusive Offers
+              - listitem [ref=e58]: Earn goCash
+              - listitem [ref=e59]: Manage Your Trips
+              - listitem [ref=e60]: Login / Signup
+            - generic [ref=e61] [cursor=pointer]
+    - generic [ref=e853]:
+      - generic [ref=e856]:
+        - generic [ref=e857]:
+          - generic [ref=e858]:
+            - generic [ref=e859]: FROM
+            - generic [ref=e860]:
+              - textbox "Enter Source" [active] [ref=e10476]: Hyderabad
+              - list:
+                - listbox "downshift-3-label"
+          - generic [ref=e862] [cursor=pointer]
+          - generic [ref=e865]:
+            - generic [ref=e866]: TO
+            - generic [ref=e867]:
+              - textbox "Enter Destination" [ref=e10477]: Pune
+              - list:
+                - listbox "downshift-4-label"
+        - generic [ref=e869]:
+          - generic [ref=e870]: DEPARTURE DATE
+          - textbox [ref=e871]: Nov 27, 2026
+        - button "UPDATE SEARCH" [ref=e873] [cursor=pointer]
+      - generic [ref=e878]:
+        - generic [ref=e880]:
+          - generic [ref=e881]:
+            - generic [ref=e882]: Filters
+            - generic [ref=e883] [cursor=pointer]: Clear All
+          - generic [ref=e884]:
+            - generic [ref=e885]:
+              - generic [ref=e886]: Popular
+              - generic [ref=e888]:
+                - generic [ref=e889] [cursor=pointer]: AC
+                - generic [ref=e892] [cursor=pointer]
+                - generic [ref=e895] [cursor=pointer]: 6PM-12AM
+                - generic [ref=e896] [cursor=pointer]: Sleeper
+            - generic [ref=e899]:
+              - generic [ref=e900]: Bus Type
+              - generic [ref=e902]:
+                - generic [ref=e903] [cursor=pointer]: AC
+                - generic [ref=e906] [cursor=pointer]: Non-AC
+                - generic [ref=e909] [cursor=pointer]: Seater
+                - generic [ref=e912] [cursor=pointer]: Sleeper
+            - generic [ref=e915]:
+              - generic [ref=e916]: SINGLE SEATER / SLEEPER
+              - generic [ref=e918]:
+                - generic [ref=e919] [cursor=pointer]: Single Seat
+                - text: ","
+            - generic [ref=e920]:
+              - generic [ref=e921]: Departure Time
+              - generic [ref=e923]:
+                - generic [ref=e924] [cursor=pointer]:
+                  - paragraph [ref=e925]
+                  - text: 12 midnight - 6 AM
+                - generic [ref=e927] [cursor=pointer]:
+                  - paragraph [ref=e928]
+                  - text: 6 AM - 12 noon
+                - generic [ref=e930] [cursor=pointer]:
+                  - paragraph [ref=e931]
+                  - text: 12 noon - 6 PM
+                - generic [ref=e933] [cursor=pointer]:
+                  - paragraph [ref=e934]
+                  - text: 6 PM - 12 midnight
+            - generic [ref=e936]:
+              - generic [ref=e937]: Arrival Time
+              - generic [ref=e939]:
+                - generic [ref=e940] [cursor=pointer]:
+                  - paragraph [ref=e941]
+                  - text: 12 midnight - 6 AM
+                - generic [ref=e943] [cursor=pointer]:
+                  - paragraph [ref=e944]
+                  - text: 6 AM - 12 noon
+                - generic [ref=e946] [cursor=pointer]:
+                  - paragraph [ref=e947]
+                  - text: 12 noon - 6 PM
+                - generic [ref=e949] [cursor=pointer]:
+                  - paragraph [ref=e950]
+                  - text: 6 PM - 12 midnight
+            - generic [ref=e952]:
+              - generic [ref=e953]:
+                - generic [ref=e954]: Boarding Point
+                - generic [ref=e955] [cursor=pointer]: Clear All
+              - textbox "Enter/Search baording point" [ref=e958]
+              - generic [ref=e962]:
+                - generic [ref=e965] [cursor=pointer]:
+                  - checkbox "Afzal Ganj Near Moti Travels Hyderabad Telangana"
+                  - generic "Afzal Ganj Near Moti Travels Hyderabad Telangana" [ref=e967]
+                - generic [ref=e970] [cursor=pointer]:
+                  - checkbox "Afzal genj Pickup by AC Van"
+                  - generic "Afzal genj Pickup by AC Van" [ref=e972]
+                - generic [ref=e975] [cursor=pointer]:
+                  - checkbox "Afzal Gunj"
+                  - generic "Afzal Gunj" [ref=e977]
+              - generic [ref=e978] [cursor=pointer]: + Show all boarding points
+            - generic [ref=e979]:
+              - generic [ref=e980]:
+                - generic [ref=e981]: Dropping Point
+                - generic [ref=e982] [cursor=pointer]: Clear All
+              - textbox "Enter/Search dropping point" [ref=e985]
+              - generic [ref=e989]:
+                - generic [ref=e992] [cursor=pointer]:
+                  - checkbox "93 avenue mall"
+                  - generic "93 avenue mall" [ref=e994]
+                - generic [ref=e997] [cursor=pointer]:
+                  - checkbox "Akashwani Hadapsar"
+                  - generic "Akashwani Hadapsar" [ref=e999]
+                - generic [ref=e1002] [cursor=pointer]:
+                  - checkbox "Anudh"
+                  - generic "Anudh" [ref=e1004]
+              - generic [ref=e1005] [cursor=pointer]: + Show all dropping points
+            - generic [ref=e1006]:
+              - generic [ref=e1007]:
+                - generic [ref=e1008]: Operator
+                - generic [ref=e1009] [cursor=pointer]: Clear All
+              - textbox "Enter/Search operator" [ref=e1012]
+              - generic [ref=e1016]:
+                - generic [ref=e1019] [cursor=pointer]:
+                  - checkbox "Abhishek Vishal Travels"
+                  - generic "Abhishek Vishal Travels" [ref=e1021]
+                - generic [ref=e1024] [cursor=pointer]:
+                  - checkbox "ABT Express"
+                  - generic "ABT Express" [ref=e1026]
+                - generic [ref=e1029] [cursor=pointer]:
+                  - checkbox "AR Group Vijaylaxmi Travels"
+                  - generic "AR Group Vijaylaxmi Travels" [ref=e1031]
+              - generic [ref=e1032] [cursor=pointer]: + Show all operators
+            - generic [ref=e1033]:
+              - generic [ref=e1034]: Amenities
+              - generic [ref=e1036]:
+                - generic [ref=e10480] [cursor=pointer]:
+                  - checkbox "Water Bottle"
+                  - generic "Water Bottle" [ref=e10485]
+                - generic [ref=e10488] [cursor=pointer]:
+                  - checkbox "Blankets"
+                  - generic "Blankets" [ref=e10493]
+                - generic [ref=e10496] [cursor=pointer]:
+                  - checkbox "Charging Point"
+                  - generic "Charging Point" [ref=e10501]
+              - generic [ref=e1061] [cursor=pointer]: + Show all Amenities
+        - generic [ref=e1062]:
+          - generic [ref=e1066]:
+            - generic [ref=e1067] [cursor=pointer]
+            - generic [ref=e1072] [cursor=pointer]:
+              - paragraph [ref=e1073]: Primo Buses
+              - paragraph [ref=e1074]: Buses with Best amenities and top operators.
+            - generic [ref=e1078] [cursor=pointer]:
+              - paragraph [ref=e1079]: Top Rated
+              - paragraph [ref=e1080]: Explore our highest rated buses on this route.
+            - generic [ref=e1084] [cursor=pointer]:
+              - paragraph [ref=e1085]: Go Deals
+              - paragraph [ref=e1086]: Special discounts on selected buses
+          - generic [ref=e1088]:
+            - generic [ref=e1089]:
+              - generic [ref=e1090]: Showing
+              - generic [ref=e1091]: 79 buses
+            - generic [ref=e1092]:
+              - generic [ref=e1093]: "Sort by:"
+              - generic [ref=e1094]:
+                - generic [ref=e1095] [cursor=pointer]: BEST
+                - generic [ref=e1098] [cursor=pointer]: RATING
+                - generic [ref=e1099] [cursor=pointer]: DEPARTURE
+                - generic [ref=e1100] [cursor=pointer]: ARRIVAL
+                - generic [ref=e1101] [cursor=pointer]: FASTEST
+                - generic [ref=e1102] [cursor=pointer]: CHEAPEST
+          - generic [ref=e1103]:
+            - generic [ref=e1130]:
+              - generic [ref=e1131]:
+                - generic [ref=e1132]:
+                  - paragraph [ref=e1133]: Jabbar Travels
+                  - paragraph [ref=e1134]: Volvo Multi Axle A/C Sleeper I-Shift B11R (2+1)
+                  - paragraph [ref=e1135]:
+                    - generic [ref=e1136]:
+                      - generic [ref=e1137]: "4.9"
+                      - text: /5
+                    - generic [ref=e1139]: 7 Ratings
+                - generic [ref=e1140]:
+                  - generic [ref=e1141]:
+                    - paragraph [ref=e1142]: 23:00
+                    - paragraph [ref=e1143]: Madinaguda
+                  - generic [ref=e1144]: 10h 0m
+                  - generic [ref=e1151]:
+                    - paragraph [ref=e1152]: 28th Nov
+                    - paragraph [ref=e1153]: 09:00
+                    - paragraph [ref=e1154]: Aundh
+                - generic [ref=e1156]:
+                  - generic [ref=e1158]:
+                    - generic [ref=e1159]: ₹
+                    - generic [ref=e1160]: "1990"
+                  - generic [ref=e1162]:
+                    - paragraph [ref=e1163]:
+                      - generic [ref=e1164]: 19 window seats
+                    - paragraph [ref=e1173]: Total 31 seats left
+                    - button "SELECT SEAT" [ref=e1175] [cursor=pointer]
+              - generic [ref=e1178]:
+                - generic [ref=e1179]: Live Tracking
+                - generic [ref=e1187]:
+                  - generic [ref=e1188] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1189] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1190] [cursor=pointer]
+            - generic [ref=e1193]:
+              - generic [ref=e1194]:
+                - generic [ref=e1195]:
+                  - paragraph [ref=e1196]: FlixBus
+                  - paragraph [ref=e1197]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e1198]:
+                    - generic [ref=e1199]:
+                      - generic [ref=e1200]: "4.8"
+                      - text: /5
+                    - generic [ref=e1202]: 91 Ratings
+                - generic [ref=e1203]:
+                  - generic [ref=e1204]:
+                    - paragraph [ref=e1205]: 19:50
+                    - paragraph [ref=e1206]: Punjagutta
+                  - generic [ref=e1207]: 10h 20m
+                  - generic [ref=e1214]:
+                    - paragraph [ref=e1215]: 28th Nov
+                    - paragraph [ref=e1216]: 06:10
+                    - paragraph [ref=e1217]: Hingane
+                - generic [ref=e1219]:
+                  - generic [ref=e1221]:
+                    - generic [ref=e1222]: ₹
+                    - generic [ref=e1223]: "932"
+                  - generic [ref=e1225]:
+                    - paragraph [ref=e1226]:
+                      - generic [ref=e1227]: 17 window seats
+                    - paragraph [ref=e1236]: Total 28 seats left
+                    - button "SELECT SEAT" [ref=e1238] [cursor=pointer]
+                - generic [ref=e1241]:
+                  - generic [ref=e1242]: People choice for
+                  - list [ref=e1244]:
+                    - listitem [ref=e1245]:
+                      - generic [ref=e1246]: • New Bus
+              - generic [ref=e1247]:
+                - generic [ref=e1248]: Live Tracking
+                - generic [ref=e1256]:
+                  - generic [ref=e1257] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1258] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1259] [cursor=pointer]
+            - generic [ref=e1262]:
+              - generic [ref=e1263]:
+                - generic [ref=e1264]:
+                  - paragraph [ref=e1265]: FlixBus
+                  - paragraph [ref=e1266]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e1267]:
+                    - generic [ref=e1268]:
+                      - generic [ref=e1269]: "4.6"
+                      - text: /5
+                    - generic [ref=e1271]: 753 Ratings
+                - generic [ref=e1272]:
+                  - generic [ref=e1273]:
+                    - paragraph [ref=e1274]: 19:05
+                    - paragraph [ref=e1275]: Nagole
+                  - generic [ref=e1276]: 11h 5m
+                  - generic [ref=e1283]:
+                    - paragraph [ref=e1284]: 28th Nov
+                    - paragraph [ref=e1285]: 06:10
+                    - paragraph [ref=e1286]: Hingane
+                - generic [ref=e1288]:
+                  - generic [ref=e1290]:
+                    - generic [ref=e1291]: ₹
+                    - generic [ref=e1292]: "961"
+                  - generic [ref=e1294]:
+                    - paragraph [ref=e1295]:
+                      - generic [ref=e1296]: 18 window seats
+                    - paragraph [ref=e1305]: Total 32 seats left
+                    - button "SELECT SEAT" [ref=e1307] [cursor=pointer]
+                - generic [ref=e1310]:
+                  - generic [ref=e1311]: People choice for
+                  - list [ref=e1313]:
+                    - listitem [ref=e1314]:
+                      - generic [ref=e1315]: • New Bus
+                    - listitem [ref=e1316]:
+                      - generic [ref=e1317]: • Comfort score
+              - generic [ref=e1318]:
+                - generic [ref=e1319]: Live Tracking
+                - generic [ref=e1327]:
+                  - generic [ref=e1328] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1329] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1330] [cursor=pointer]
+            - generic [ref=e1333]:
+              - generic [ref=e1334]:
+                - generic [ref=e1335]:
+                  - paragraph [ref=e1336]: FlixBus
+                  - paragraph [ref=e1337]: A/C Sleeper (2+1)
+                  - paragraph [ref=e1338]:
+                    - generic [ref=e1339]:
+                      - generic [ref=e1340]: "4.7"
+                      - text: /5
+                    - generic [ref=e1342]: 818 Ratings
+                - generic [ref=e1343]:
+                  - generic [ref=e1344]:
+                    - paragraph [ref=e1345]: 19:50
+                    - paragraph [ref=e1346]: Nagole
+                  - generic [ref=e1347]: 11h 5m
+                  - generic [ref=e1354]:
+                    - paragraph [ref=e1355]: 28th Nov
+                    - paragraph [ref=e1356]: 06:55
+                    - paragraph [ref=e1357]: Hingane
+                - generic [ref=e1359]:
+                  - generic [ref=e1361]:
+                    - generic [ref=e1362]: ₹
+                    - generic [ref=e1363]: "961"
+                  - generic [ref=e1365]:
+                    - paragraph [ref=e1366]:
+                      - generic [ref=e1367]: 15 window seats
+                    - paragraph [ref=e1376]: Total 26 seats left
+                    - button "SELECT SEAT" [ref=e1378] [cursor=pointer]
+                - generic [ref=e1381]:
+                  - generic [ref=e1382]: People choice for
+                  - list [ref=e1384]:
+                    - listitem [ref=e1385]:
+                      - generic [ref=e1386]: • New Bus
+                    - listitem [ref=e1387]:
+                      - generic [ref=e1388]: • Comfort score
+              - generic [ref=e1389]:
+                - generic [ref=e1390]: Live Tracking
+                - generic [ref=e1398]:
+                  - generic [ref=e1399] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1400] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1401] [cursor=pointer]
+            - generic [ref=e1404]:
+              - generic [ref=e1405]:
+                - generic [ref=e1406]:
+                  - paragraph [ref=e1407]: BSR Tours And Travels
+                  - paragraph [ref=e1408]: A/C Sleeper (2+1)
+                  - paragraph [ref=e1409]:
+                    - generic [ref=e1410]:
+                      - generic [ref=e1411]: "4.6"
+                      - text: /5
+                    - generic [ref=e1413]: 735 Ratings
+                - generic [ref=e1414]:
+                  - generic [ref=e1415]:
+                    - paragraph [ref=e1416]: 23:00
+                    - paragraph [ref=e1417]: Isnapur
+                  - generic [ref=e1418]: 10h 20m
+                  - generic [ref=e1425]:
+                    - paragraph [ref=e1426]: 28th Nov
+                    - paragraph [ref=e1427]: 09:20
+                    - paragraph [ref=e1428]: Nigdi
+                - generic [ref=e1430]:
+                  - generic [ref=e1432]:
+                    - generic [ref=e1433]: ₹
+                    - generic [ref=e1434]: "1259"
+                  - generic [ref=e1436]:
+                    - paragraph [ref=e1437]:
+                      - generic [ref=e1438]: 19 window seats
+                    - paragraph [ref=e1447]: Total 33 seats left
+                    - button "SELECT SEAT" [ref=e1449] [cursor=pointer]
+                - generic [ref=e1452]:
+                  - generic [ref=e1453]: People choice for
+                  - list [ref=e1455]:
+                    - listitem [ref=e1456]:
+                      - generic [ref=e1457]: • Comfort score
+              - generic [ref=e1458]:
+                - generic [ref=e1459]: Live Tracking
+                - generic [ref=e1467]:
+                  - generic [ref=e1468] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1469] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1470] [cursor=pointer]
+            - generic [ref=e1473]:
+              - generic [ref=e1474]:
+                - generic [ref=e1475]:
+                  - paragraph [ref=e1476]: VeloBus
+                  - paragraph [ref=e1477]: A/C Sleeper (2+1)
+                  - paragraph [ref=e1478]:
+                    - generic [ref=e1479]:
+                      - generic [ref=e1480]: "4.9"
+                      - text: /5
+                    - generic [ref=e1482]: 9 Ratings
+                - generic [ref=e1483]:
+                  - generic [ref=e1484]:
+                    - paragraph [ref=e1485]: 19:10
+                    - paragraph [ref=e1486]: Lakdikapul
+                  - generic [ref=e1487]: 11h 40m
+                  - generic [ref=e1494]:
+                    - paragraph [ref=e1495]: 28th Nov
+                    - paragraph [ref=e1496]: 06:50
+                    - paragraph [ref=e1497]: Hadapsar - Opp Akashwani Near Vaishali Hotel
+                - generic [ref=e1499]:
+                  - generic [ref=e1501]:
+                    - generic [ref=e1502]: ₹
+                    - generic [ref=e1503]: "1700"
+                  - generic [ref=e1505]:
+                    - paragraph [ref=e1506]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e1508] [cursor=pointer]
+              - generic [ref=e1511]:
+                - generic [ref=e1512]: Live Tracking
+                - generic [ref=e1520]:
+                  - generic [ref=e1521] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1522] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1523] [cursor=pointer]
+            - generic [ref=e1526]:
+              - generic [ref=e1527]:
+                - generic [ref=e1528]:
+                  - paragraph [ref=e1529]: FlixBus
+                  - paragraph [ref=e1530]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e1531]:
+                    - generic [ref=e1532]:
+                      - generic [ref=e1533]: "4.6"
+                      - text: /5
+                    - generic [ref=e1535]: 854 Ratings
+                - generic [ref=e1536]:
+                  - generic [ref=e1537]:
+                    - paragraph [ref=e1538]: 21:20
+                    - paragraph [ref=e1539]: Sangeet X Roads
+                  - generic [ref=e1540]: 8h 15m
+                  - generic [ref=e1547]:
+                    - paragraph [ref=e1548]: 28th Nov
+                    - paragraph [ref=e1549]: 05:35
+                    - paragraph [ref=e1550]: Hingane
+                - generic [ref=e1552]:
+                  - generic [ref=e1554]:
+                    - generic [ref=e1555]: ₹
+                    - generic [ref=e1556]: "713"
+                  - generic [ref=e1558]:
+                    - paragraph [ref=e1559]:
+                      - generic [ref=e1560]: 12 window seats
+                    - paragraph [ref=e1569]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e1571] [cursor=pointer]
+                - generic [ref=e1574]:
+                  - generic [ref=e1575]: People choice for
+                  - list [ref=e1577]:
+                    - listitem [ref=e1578]:
+                      - generic [ref=e1579]: • New Bus
+                    - listitem [ref=e1580]:
+                      - generic [ref=e1581]: • Comfort score
+              - generic [ref=e1582]:
+                - generic [ref=e1583]: Live Tracking
+                - generic [ref=e1591]:
+                  - generic [ref=e1592] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1593] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1594] [cursor=pointer]
+            - generic [ref=e1597]:
+              - generic [ref=e1598]:
+                - generic [ref=e1599]:
+                  - paragraph [ref=e1600]: zingbus plus
+                  - paragraph [ref=e1601]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e1602]:
+                    - generic [ref=e1603]:
+                      - generic [ref=e1604]: "4.8"
+                      - text: /5
+                    - generic [ref=e1606]: 54 Ratings
+                - generic [ref=e1607]:
+                  - generic [ref=e1608]:
+                    - paragraph [ref=e1609]: 20:30
+                    - paragraph [ref=e1610]: Zaheerabad
+                  - generic [ref=e1611]: 8h 5m
+                  - generic [ref=e1618]:
+                    - paragraph [ref=e1619]: 28th Nov
+                    - paragraph [ref=e1620]: 04:35
+                    - paragraph [ref=e1621]: Hadapsar
+                - generic [ref=e1623]:
+                  - generic [ref=e1624]:
+                    - generic [ref=e1625]:
+                      - generic [ref=e1626]: ₹
+                      - generic [ref=e1627]: "1759"
+                    - paragraph [ref=e1628]: ₹2011
+                    - generic [ref=e1629]: goDeal Applied
+                  - generic [ref=e1634]:
+                    - paragraph [ref=e1635]:
+                      - generic [ref=e1636]: 13 window seats
+                    - paragraph [ref=e1645]: Total 25 seats left
+                    - button "SELECT SEAT" [ref=e1647] [cursor=pointer]
+                - generic [ref=e1650]:
+                  - generic [ref=e1651]: People choice for
+                  - list [ref=e1653]:
+                    - listitem [ref=e1654]:
+                      - generic [ref=e1655]: • New Bus
+              - generic [ref=e1656]:
+                - generic [ref=e1657]: Live Tracking
+                - generic [ref=e1665]:
+                  - generic [ref=e1666] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1667] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1668] [cursor=pointer]
+            - generic [ref=e1671]:
+              - generic [ref=e1672]:
+                - generic [ref=e1673]:
+                  - paragraph [ref=e1674]: BSR Tours And Travels
+                  - paragraph [ref=e1675]: A/C Sleeper (2+1)
+                  - paragraph [ref=e1676]:
+                    - generic [ref=e1677]:
+                      - generic [ref=e1678]: "4.7"
+                      - text: /5
+                    - generic [ref=e1680]: 974 Ratings
+                - generic [ref=e1681]:
+                  - generic [ref=e1682]:
+                    - paragraph [ref=e1683]: 20:30
+                    - paragraph [ref=e1684]: Madinaguda
+                  - generic [ref=e1685]: 11h 0m
+                  - generic [ref=e1692]:
+                    - paragraph [ref=e1693]: 28th Nov
+                    - paragraph [ref=e1694]: 07:30
+                    - paragraph [ref=e1695]: Jagtap Dairy Chowk
+                - generic [ref=e1697]:
+                  - generic [ref=e1699]:
+                    - generic [ref=e1700]: ₹
+                    - generic [ref=e1701]: "1609"
+                  - generic [ref=e1703]:
+                    - paragraph [ref=e1704]:
+                      - generic [ref=e1705]: 11 window seats
+                    - paragraph [ref=e1714]: Total 23 seats left
+                    - button "SELECT SEAT" [ref=e1716] [cursor=pointer]
+                - generic [ref=e1719]:
+                  - generic [ref=e1720]: People choice for
+                  - list [ref=e1722]:
+                    - listitem [ref=e1723]:
+                      - generic [ref=e1724]: • On Time
+                    - listitem [ref=e1725]:
+                      - generic [ref=e1726]: • Comfort score
+              - generic [ref=e1727]:
+                - generic [ref=e1728]: Live Tracking
+                - generic [ref=e1736]:
+                  - generic [ref=e1737] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1738] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1739] [cursor=pointer]
+            - generic [ref=e1742]:
+              - generic [ref=e1743]:
+                - generic [ref=e1744]:
+                  - paragraph [ref=e1745]: zingbus plus
+                  - paragraph [ref=e1746]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e1747]:
+                    - generic [ref=e1748]:
+                      - generic [ref=e1749]: "4.7"
+                      - text: /5
+                    - generic [ref=e1751]: 777 Ratings
+                - generic [ref=e1752]:
+                  - generic [ref=e1753]:
+                    - paragraph [ref=e1754]: 22:00
+                    - paragraph [ref=e1755]: Zaheerabad
+                  - generic [ref=e1756]: 6h 45m
+                  - generic [ref=e1763]:
+                    - paragraph [ref=e1764]: 28th Nov
+                    - paragraph [ref=e1765]: 04:45
+                    - paragraph [ref=e1766]: Hingane
+                - generic [ref=e1768]:
+                  - generic [ref=e1769]:
+                    - generic [ref=e1770]:
+                      - generic [ref=e1771]: ₹
+                      - generic [ref=e1772]: "946"
+                    - paragraph [ref=e1773]: ₹1082
+                    - generic [ref=e1774]: goDeal Applied
+                  - generic [ref=e1779]:
+                    - paragraph [ref=e1780]: Total 21 seats left
+                    - button "SELECT SEAT" [ref=e1782] [cursor=pointer]
+                - generic [ref=e1785]:
+                  - generic [ref=e1786]: People choice for
+                  - list [ref=e1788]:
+                    - listitem [ref=e1789]:
+                      - generic [ref=e1790]: • On Time
+                    - listitem [ref=e1791]:
+                      - generic [ref=e1792]: • Toilet
+                    - listitem [ref=e1793]:
+                      - generic [ref=e1794]: • New Bus
+                    - listitem [ref=e1795]:
+                      - generic [ref=e1796]: • Comfort score
+              - generic [ref=e1797]:
+                - generic [ref=e1798]: Live Tracking
+                - generic [ref=e1806]:
+                  - generic [ref=e1807] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1808] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1809] [cursor=pointer]
+            - generic [ref=e1812]:
+              - generic [ref=e1813]:
+                - generic [ref=e1814]:
+                  - paragraph [ref=e1815]: Madesh Travels
+                  - paragraph [ref=e1816]: Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)
+                  - paragraph [ref=e1817]:
+                    - generic [ref=e1818]:
+                      - generic [ref=e1819]: "5"
+                      - text: /5
+                    - generic [ref=e1821]: 15 Ratings
+                - generic [ref=e1822]:
+                  - generic [ref=e1823]:
+                    - paragraph [ref=e1824]: 18:55
+                    - paragraph [ref=e1825]: Patancheru
+                  - generic [ref=e1826]: 10h 50m
+                  - generic [ref=e1833]:
+                    - paragraph [ref=e1834]: 28th Nov
+                    - paragraph [ref=e1835]: 05:45
+                    - paragraph [ref=e1836]: Railway Station
+                - generic [ref=e1838]:
+                  - generic [ref=e1840]:
+                    - generic [ref=e1841]: ₹
+                    - generic [ref=e1842]: "1999"
+                  - generic [ref=e1844]:
+                    - paragraph [ref=e1845]: Total 15 seats left
+                    - button "SELECT SEAT" [ref=e1847] [cursor=pointer]
+              - generic [ref=e1850]:
+                - generic [ref=e1851]: Live Tracking
+                - generic [ref=e1859]:
+                  - generic [ref=e1860] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1861] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1862] [cursor=pointer]
+            - generic [ref=e1865]:
+              - generic [ref=e1866]:
+                - generic [ref=e1867]:
+                  - paragraph [ref=e1868]: VSR Tours and Travels
+                  - paragraph [ref=e1869]: A/C Sleeper (2+1)
+                  - paragraph [ref=e1870]:
+                    - generic [ref=e1871]:
+                      - generic [ref=e1872]: "4.6"
+                      - text: /5
+                    - generic [ref=e1874]: 955 Ratings
+                - generic [ref=e1875]:
+                  - generic [ref=e1876]:
+                    - paragraph [ref=e1877]: 21:15
+                    - paragraph [ref=e1878]: Ramachandra Puram
+                  - generic [ref=e1879]: 10h 55m
+                  - generic [ref=e1886]:
+                    - paragraph [ref=e1887]: 28th Nov
+                    - paragraph [ref=e1888]: 08:10
+                    - paragraph [ref=e1889]: Nigdi
+                - generic [ref=e1891]:
+                  - generic [ref=e1893]:
+                    - generic [ref=e1894]: ₹
+                    - generic [ref=e1895]: "1509"
+                  - generic [ref=e1897]:
+                    - paragraph [ref=e1898]:
+                      - generic [ref=e1899]: 13 window seats
+                    - paragraph [ref=e1908]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e1910] [cursor=pointer]
+                - generic [ref=e1913]:
+                  - generic [ref=e1914]: People choice for
+                  - list [ref=e1916]:
+                    - listitem [ref=e1917]:
+                      - generic [ref=e1918]: • On Time
+                    - listitem [ref=e1919]:
+                      - generic [ref=e1920]: • Comfort score
+              - generic [ref=e1921]:
+                - generic [ref=e1922]: Live Tracking
+                - generic [ref=e1930]:
+                  - generic [ref=e1931] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e1932] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e1933] [cursor=pointer]
+            - generic [ref=e10502]:
+              - generic [ref=e10503]:
+                - generic [ref=e10504]:
+                  - paragraph [ref=e10505]: Mythri Tours And Travels
+                  - paragraph [ref=e10506]: A/C Sleeper (2+1)
+                  - paragraph [ref=e10507]:
+                    - generic [ref=e10508]:
+                      - generic [ref=e10509]: "4.6"
+                      - text: /5
+                    - generic [ref=e10511]: 846 Ratings
+                - generic [ref=e10512]:
+                  - generic [ref=e10513]:
+                    - paragraph [ref=e10514]: 18:25
+                    - paragraph [ref=e10515]: Paradise
+                  - generic [ref=e10516]: 13h 5m
+                  - generic [ref=e10523]:
+                    - paragraph [ref=e10524]: 28th Nov
+                    - paragraph [ref=e10525]: 07:30
+                    - paragraph [ref=e10526]: Fatima Nagar
+                - generic [ref=e10528]:
+                  - generic [ref=e10530]:
+                    - generic [ref=e10531]: ₹
+                    - generic [ref=e10532]: "1269"
+                  - generic [ref=e10534]:
+                    - paragraph [ref=e10535]:
+                      - generic [ref=e10536]: 14 window seats
+                    - paragraph [ref=e10545]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e10547] [cursor=pointer]
+                - generic [ref=e10550]:
+                  - generic [ref=e10551]: People choice for
+                  - list [ref=e10553]:
+                    - listitem [ref=e10554]:
+                      - generic [ref=e10555]: • Comfort score
+              - generic [ref=e10556]:
+                - generic [ref=e10557]: Live Tracking
+                - generic [ref=e10565]:
+                  - generic [ref=e10566] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10567] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10568] [cursor=pointer]
+            - generic [ref=e10571]:
+              - generic [ref=e10572]:
+                - generic [ref=e10573]:
+                  - paragraph [ref=e10574]: DMR Travels
+                  - paragraph [ref=e10575]: A/C Sleeper (2+1)
+                  - paragraph [ref=e10576]:
+                    - generic [ref=e10577]:
+                      - generic [ref=e10578]: "4.6"
+                      - text: /5
+                    - generic [ref=e10580]: 7 Ratings
+                - generic [ref=e10581]:
+                  - generic [ref=e10582]:
+                    - paragraph [ref=e10583]: 20:30
+                    - paragraph [ref=e10584]: Lakdikapool (free metro pickup)
+                  - generic [ref=e10585]: 11h 30m
+                  - generic [ref=e10592]:
+                    - paragraph [ref=e10593]: 28th Nov
+                    - paragraph [ref=e10594]: 08:00
+                    - paragraph [ref=e10595]: Nigdi
+                - generic [ref=e10597]:
+                  - generic [ref=e10599]:
+                    - generic [ref=e10600]: ₹
+                    - generic [ref=e10601]: "1500"
+                  - generic [ref=e10603]:
+                    - paragraph [ref=e10604]:
+                      - generic [ref=e10605]: 16 window seats
+                    - paragraph [ref=e10614]: Total 28 seats left
+                    - button "SELECT SEAT" [ref=e10616] [cursor=pointer]
+              - generic [ref=e10619]:
+                - generic [ref=e10620]: Live Tracking
+                - generic [ref=e10628]:
+                  - generic [ref=e10629] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10630] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10631] [cursor=pointer]
+            - generic [ref=e10634]:
+              - generic [ref=e10635]:
+                - generic [ref=e10636]:
+                  - paragraph [ref=e10637]: FlixBus
+                  - paragraph [ref=e10638]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e10639]:
+                    - generic [ref=e10640]:
+                      - generic [ref=e10641]: "4.4"
+                      - text: /5
+                    - generic [ref=e10643]: 575 Ratings
+                - generic [ref=e10644]:
+                  - generic [ref=e10645]:
+                    - paragraph [ref=e10646]: 21:30
+                    - paragraph [ref=e10647]: Punjagutta
+                  - generic [ref=e10648]: 9h 55m
+                  - generic [ref=e10655]:
+                    - paragraph [ref=e10656]: 28th Nov
+                    - paragraph [ref=e10657]: 07:25
+                    - paragraph [ref=e10658]: Hingane
+                - generic [ref=e10660]:
+                  - generic [ref=e10662]:
+                    - generic [ref=e10663]: ₹
+                    - generic [ref=e10664]: "799"
+                  - generic [ref=e10666]:
+                    - paragraph [ref=e10667]:
+                      - generic [ref=e10668]: 16 window seats
+                    - paragraph [ref=e10677]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e10679] [cursor=pointer]
+                - generic [ref=e10682]:
+                  - generic [ref=e10683]: People choice for
+                  - list [ref=e10685]:
+                    - listitem [ref=e10686]:
+                      - generic [ref=e10687]: • Comfort score
+              - generic [ref=e10688]:
+                - generic [ref=e10689]: Live Tracking
+                - generic [ref=e10697]:
+                  - generic [ref=e10698] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10699] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10700] [cursor=pointer]
+            - generic [ref=e10703]:
+              - generic [ref=e10704]:
+                - generic [ref=e10705]:
+                  - paragraph [ref=e10706]: Mythri Tours And Travels
+                  - paragraph [ref=e10707]: A/C Sleeper (2+1)
+                  - paragraph [ref=e10708]:
+                    - generic [ref=e10709]:
+                      - generic [ref=e10710]: "4.5"
+                      - text: /5
+                    - generic [ref=e10712]: 332 Ratings
+                - generic [ref=e10713]:
+                  - generic [ref=e10714]:
+                    - paragraph [ref=e10715]: 18:00
+                    - paragraph [ref=e10716]: Miyapur
+                  - generic [ref=e10717]: 11h 0m
+                  - generic [ref=e10724]:
+                    - paragraph [ref=e10725]: 28th Nov
+                    - paragraph [ref=e10726]: 05:00
+                    - paragraph [ref=e10727]: Shivaji Nagar
+                - generic [ref=e10729]:
+                  - generic [ref=e10731]:
+                    - generic [ref=e10732]: ₹
+                    - generic [ref=e10733]: "1550"
+                  - generic [ref=e10735]:
+                    - paragraph [ref=e10736]:
+                      - generic [ref=e10737]: 12 window seats
+                    - paragraph [ref=e10746]: Total 23 seats left
+                    - button "SELECT SEAT" [ref=e10748] [cursor=pointer]
+                - generic [ref=e10751]:
+                  - generic [ref=e10752]: People choice for
+                  - list [ref=e10754]:
+                    - listitem [ref=e10755]:
+                      - generic [ref=e10756]: • On Time
+                    - listitem [ref=e10757]:
+                      - generic [ref=e10758]: • Comfort score
+              - generic [ref=e10759]:
+                - generic [ref=e10760]: Live Tracking
+                - generic [ref=e10768]:
+                  - generic [ref=e10769] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10770] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10771] [cursor=pointer]
+            - generic [ref=e10774]:
+              - generic [ref=e10775]:
+                - generic [ref=e10776]:
+                  - paragraph [ref=e10777]: FlixBus
+                  - paragraph [ref=e10778]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e10779]:
+                    - generic [ref=e10780]:
+                      - generic [ref=e10781]: "4.3"
+                      - text: /5
+                    - generic [ref=e10783]: 28 Ratings
+                - generic [ref=e10784]:
+                  - generic [ref=e10785]:
+                    - paragraph [ref=e10786]: 20:05
+                    - paragraph [ref=e10787]: Punjagutta
+                  - generic [ref=e10788]: 10h 25m
+                  - generic [ref=e10795]:
+                    - paragraph [ref=e10796]: 28th Nov
+                    - paragraph [ref=e10797]: 06:30
+                    - paragraph [ref=e10798]: Hingane
+                - generic [ref=e10800]:
+                  - generic [ref=e10802]:
+                    - generic [ref=e10803]: ₹
+                    - generic [ref=e10804]: "961"
+                  - generic [ref=e10806]:
+                    - paragraph [ref=e10807]:
+                      - generic [ref=e10808]: 19 window seats
+                    - paragraph [ref=e10817]: Total 31 seats left
+                    - button "SELECT SEAT" [ref=e10819] [cursor=pointer]
+              - generic [ref=e10822]:
+                - generic [ref=e10823]: Live Tracking
+                - generic [ref=e10831]:
+                  - generic [ref=e10832] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10833] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10834] [cursor=pointer]
+            - generic [ref=e10837]:
+              - generic [ref=e10838]:
+                - generic [ref=e10839]:
+                  - paragraph [ref=e10840]: Kanuri Travels
+                  - paragraph [ref=e10841]: A/C Sleeper (2+1)
+                  - paragraph [ref=e10842]:
+                    - generic [ref=e10843]:
+                      - generic [ref=e10844]: "4.6"
+                      - text: /5
+                    - generic [ref=e10846]: 892 Ratings
+                - generic [ref=e10847]:
+                  - generic [ref=e10848]:
+                    - paragraph [ref=e10849]: 20:00
+                    - paragraph [ref=e10850]: Miyapur
+                  - generic [ref=e10851]: 10h 25m
+                  - generic [ref=e10858]:
+                    - paragraph [ref=e10859]: 28th Nov
+                    - paragraph [ref=e10860]: 06:25
+                    - paragraph [ref=e10861]: Hadapsar
+                - generic [ref=e10863]:
+                  - generic [ref=e10865]:
+                    - generic [ref=e10866]: ₹
+                    - generic [ref=e10867]: "1799"
+                  - generic [ref=e10869]:
+                    - paragraph [ref=e10870]:
+                      - generic [ref=e10871]: 8 window seats
+                    - paragraph [ref=e10880]: Total 15 seats left
+                    - button "SELECT SEAT" [ref=e10882] [cursor=pointer]
+              - generic [ref=e10885]:
+                - generic [ref=e10886]: Live Tracking
+                - generic [ref=e10894]:
+                  - generic [ref=e10895] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10896] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10897] [cursor=pointer]
+            - generic [ref=e10900]:
+              - generic [ref=e10901]:
+                - generic [ref=e10902]:
+                  - paragraph [ref=e10903]: IntrCity SmartBus
+                  - paragraph [ref=e10904]: Bharat Benz A/C Seater /Sleeper (2+1)
+                  - paragraph [ref=e10905]:
+                    - generic [ref=e10906]:
+                      - generic [ref=e10907]: "4.1"
+                      - text: /5
+                    - generic [ref=e10909]: 629 Ratings
+                - generic [ref=e10910]:
+                  - generic [ref=e10911]:
+                    - paragraph [ref=e10912]: 23:35
+                    - paragraph [ref=e10913]: Isnapur
+                  - generic [ref=e10914]: 7h 50m
+                  - generic [ref=e10921]:
+                    - paragraph [ref=e10922]: 28th Nov
+                    - paragraph [ref=e10923]: 07:25
+                    - paragraph [ref=e10924]: Others
+                - generic [ref=e10926]:
+                  - generic [ref=e10928]:
+                    - generic [ref=e10929]: ₹
+                    - generic [ref=e10930]: "819"
+                  - generic [ref=e10932]:
+                    - paragraph [ref=e10933]:
+                      - generic [ref=e10934]: 19 window seats
+                    - paragraph [ref=e10943]: Total 38 seats left
+                    - button "SELECT SEAT" [ref=e10945] [cursor=pointer]
+                - generic [ref=e10948]:
+                  - generic [ref=e10949]: People choice for
+                  - list [ref=e10951]:
+                    - listitem [ref=e10952]:
+                      - generic [ref=e10953]: • New Bus
+              - generic [ref=e10954]:
+                - generic [ref=e10955]: Live Tracking
+                - generic [ref=e10963]:
+                  - generic [ref=e10964] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e10965] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e10966] [cursor=pointer]
+            - generic [ref=e10969]:
+              - generic [ref=e10970]:
+                - generic [ref=e10971]:
+                  - paragraph [ref=e10972]: IntrCity SmartBus
+                  - paragraph [ref=e10973]: AC Sleeper (2+1)
+                  - paragraph [ref=e10974]:
+                    - generic [ref=e10975]:
+                      - generic [ref=e10976]: "4.5"
+                      - text: /5
+                    - generic [ref=e10978]: 267 Ratings
+                - generic [ref=e10979]:
+                  - generic [ref=e10980]:
+                    - paragraph [ref=e10981]: 22:15
+                    - paragraph [ref=e10982]: Isnapur
+                  - generic [ref=e10983]: 10h 0m
+                  - generic [ref=e10990]:
+                    - paragraph [ref=e10991]: 28th Nov
+                    - paragraph [ref=e10992]: 08:15
+                    - paragraph [ref=e10993]: Wakad
+                - generic [ref=e10995]:
+                  - generic [ref=e10997]:
+                    - generic [ref=e10998]: ₹
+                    - generic [ref=e10999]: "1479"
+                  - generic [ref=e11001]:
+                    - paragraph [ref=e11002]:
+                      - generic [ref=e11003]: 11 window seats
+                    - paragraph [ref=e11012]: Total 21 seats left
+                    - button "SELECT SEAT" [ref=e11014] [cursor=pointer]
+                - generic [ref=e11017]:
+                  - generic [ref=e11018]: People choice for
+                  - list [ref=e11020]:
+                    - listitem [ref=e11021]:
+                      - generic [ref=e11022]: • On Time
+                    - listitem [ref=e11023]:
+                      - generic [ref=e11024]: • Toilet
+                    - listitem [ref=e11025]:
+                      - generic [ref=e11026]: • Comfort score
+              - generic [ref=e11027]:
+                - generic [ref=e11028]: Live Tracking
+                - generic [ref=e11036]:
+                  - generic [ref=e11037] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11038] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11039] [cursor=pointer]
+            - generic [ref=e11042]:
+              - generic [ref=e11043]:
+                - generic [ref=e11044]:
+                  - paragraph [ref=e11045]: Jabbar Travels
+                  - paragraph [ref=e11046]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11047]:
+                    - generic [ref=e11048]:
+                      - generic [ref=e11049]: "4.4"
+                      - text: /5
+                    - generic [ref=e11051]: 280 Ratings
+                - generic [ref=e11052]:
+                  - generic [ref=e11053]:
+                    - paragraph [ref=e11054]: 18:30
+                    - paragraph [ref=e11055]: SR Nagar
+                  - generic [ref=e11056]: 12h 30m
+                  - generic [ref=e11063]:
+                    - paragraph [ref=e11064]: 28th Nov
+                    - paragraph [ref=e11065]: 07:00
+                    - paragraph [ref=e11066]: Wakad
+                - generic [ref=e11068]:
+                  - generic [ref=e11070]:
+                    - generic [ref=e11071]: ₹
+                    - generic [ref=e11072]: "1275"
+                  - generic [ref=e11074]:
+                    - paragraph [ref=e11075]:
+                      - generic [ref=e11076]: 12 window seats
+                    - paragraph [ref=e11085]: Total 25 seats left
+                    - button "SELECT SEAT" [ref=e11087] [cursor=pointer]
+                - generic [ref=e11090]:
+                  - generic [ref=e11091]: People choice for
+                  - list [ref=e11093]:
+                    - listitem [ref=e11094]:
+                      - generic [ref=e11095]: • On Time
+                    - listitem [ref=e11096]:
+                      - generic [ref=e11097]: • New Bus
+                    - listitem [ref=e11098]:
+                      - generic [ref=e11099]: • Comfort score
+              - generic [ref=e11100]:
+                - generic [ref=e11101]: Live Tracking
+                - generic [ref=e11109]:
+                  - generic [ref=e11110] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11111] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11112] [cursor=pointer]
+            - generic [ref=e11115]:
+              - generic [ref=e11116]:
+                - generic [ref=e11117]:
+                  - paragraph [ref=e11118]: IntrCity SmartBus
+                  - paragraph [ref=e11119]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e11120]:
+                    - generic [ref=e11121]:
+                      - generic [ref=e11122]: "4.1"
+                      - text: /5
+                    - generic [ref=e11124]: 800 Ratings
+                - generic [ref=e11125]:
+                  - generic [ref=e11126]:
+                    - paragraph [ref=e11127]: 23:55
+                    - paragraph [ref=e11128]: Serilingampalli
+                  - generic [ref=e11129]: 8h 25m
+                  - generic [ref=e11136]:
+                    - paragraph [ref=e11137]: 28th Nov
+                    - paragraph [ref=e11138]: 08:20
+                    - paragraph [ref=e11139]: Others
+                - generic [ref=e11141]:
+                  - generic [ref=e11143]:
+                    - generic [ref=e11144]: ₹
+                    - generic [ref=e11145]: "909"
+                  - generic [ref=e11147]:
+                    - paragraph [ref=e11148]:
+                      - generic [ref=e11149]: 19 window seats
+                    - paragraph [ref=e11158]: Total 37 seats left
+                    - button "SELECT SEAT" [ref=e11160] [cursor=pointer]
+                - generic [ref=e11163]:
+                  - generic [ref=e11164]: People choice for
+                  - list [ref=e11166]:
+                    - listitem [ref=e11167]:
+                      - generic [ref=e11168]: • Toilet
+                    - listitem [ref=e11169]:
+                      - generic [ref=e11170]: • New Bus
+                    - listitem [ref=e11171]:
+                      - generic [ref=e11172]: • Lounge
+              - generic [ref=e11173]:
+                - generic [ref=e11174]: Live Tracking
+                - generic [ref=e11182]:
+                  - generic [ref=e11183] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11184] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11185] [cursor=pointer]
+            - generic [ref=e11188]:
+              - generic [ref=e11189]:
+                - generic [ref=e11190]:
+                  - paragraph [ref=e11191]: Go Tour Travels and Holidays
+                  - paragraph [ref=e11192]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11193]:
+                    - generic [ref=e11194]:
+                      - generic [ref=e11195]: "4.5"
+                      - text: /5
+                    - generic [ref=e11197]: 253 Ratings
+                - generic [ref=e11198]:
+                  - generic [ref=e11199]:
+                    - paragraph [ref=e11200]: 18:00
+                    - paragraph [ref=e11201]: Miyapur
+                  - generic [ref=e11202]: 11h 30m
+                  - generic [ref=e11209]:
+                    - paragraph [ref=e11210]: 28th Nov
+                    - paragraph [ref=e11211]: 05:30
+                    - paragraph [ref=e11212]: Railway Station
+                - generic [ref=e11214]:
+                  - generic [ref=e11216]:
+                    - generic [ref=e11217]: ₹
+                    - generic [ref=e11218]: "1275"
+                  - generic [ref=e11220]:
+                    - paragraph [ref=e11221]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e11223] [cursor=pointer]
+                - generic [ref=e11226]:
+                  - generic [ref=e11227]: People choice for
+                  - list [ref=e11229]:
+                    - listitem [ref=e11230]:
+                      - generic [ref=e11231]: • On Time
+                    - listitem [ref=e11232]:
+                      - generic [ref=e11233]: • New Bus
+              - generic [ref=e11234]:
+                - generic [ref=e11235]: Live Tracking
+                - generic [ref=e11243]:
+                  - generic [ref=e11244] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11245] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11246] [cursor=pointer]
+            - generic [ref=e11249]:
+              - generic [ref=e11250]:
+                - generic [ref=e11251]:
+                  - paragraph [ref=e11252]: Raj Ratan Tours And Travels
+                  - paragraph [ref=e11253]: Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)
+                  - paragraph [ref=e11254]:
+                    - generic [ref=e11255]:
+                      - generic [ref=e11256]: "4.7"
+                      - text: /5
+                    - generic [ref=e11258]: 96 Ratings
+                - generic [ref=e11259]:
+                  - generic [ref=e11260]:
+                    - paragraph [ref=e11261]: 21:45
+                    - paragraph [ref=e11262]: Lakdikapul
+                  - generic [ref=e11263]: 8h 45m
+                  - generic [ref=e11270]:
+                    - paragraph [ref=e11271]: 28th Nov
+                    - paragraph [ref=e11272]: 06:30
+                    - paragraph [ref=e11273]: Kurkumbh
+                - generic [ref=e11275]:
+                  - generic [ref=e11277]:
+                    - generic [ref=e11278]: ₹
+                    - generic [ref=e11279]: "2499"
+                  - generic [ref=e11281]:
+                    - paragraph [ref=e11282]:
+                      - generic [ref=e11283]: 9 window seats
+                    - paragraph [ref=e11292]: Total 17 seats left
+                    - button "SELECT SEAT" [ref=e11294] [cursor=pointer]
+              - generic [ref=e11297]:
+                - generic [ref=e11298]: Live Tracking
+                - generic [ref=e11306]:
+                  - generic [ref=e11307] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11308] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11309] [cursor=pointer]
+            - generic [ref=e11312]:
+              - generic [ref=e11313]:
+                - generic [ref=e11314]:
+                  - paragraph [ref=e11315]: Go Tour Travels and Holidays
+                  - paragraph [ref=e11316]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11317]:
+                    - generic [ref=e11318]:
+                      - generic [ref=e11319]: "4.4"
+                      - text: /5
+                    - generic [ref=e11321]: 277 Ratings
+                - generic [ref=e11322]:
+                  - generic [ref=e11323]:
+                    - paragraph [ref=e11324]: 19:15
+                    - paragraph [ref=e11325]: Miyapur
+                  - generic [ref=e11326]: 11h 0m
+                  - generic [ref=e11333]:
+                    - paragraph [ref=e11334]: 28th Nov
+                    - paragraph [ref=e11335]: 06:15
+                    - paragraph [ref=e11336]: Railway Station
+                - generic [ref=e11338]:
+                  - generic [ref=e11340]:
+                    - generic [ref=e11341]: ₹
+                    - generic [ref=e11342]: "1260"
+                  - generic [ref=e11344]:
+                    - paragraph [ref=e11345]: Total 26 seats left
+                    - button "SELECT SEAT" [ref=e11347] [cursor=pointer]
+                - generic [ref=e11350]:
+                  - generic [ref=e11351]: People choice for
+                  - list [ref=e11353]:
+                    - listitem [ref=e11354]:
+                      - generic [ref=e11355]: • New Bus
+              - generic [ref=e11356]:
+                - generic [ref=e11357]: Live Tracking
+                - generic [ref=e11365]:
+                  - generic [ref=e11366] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11367] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11368] [cursor=pointer]
+            - generic [ref=e11371]:
+              - generic [ref=e11372]:
+                - generic [ref=e11373]:
+                  - paragraph [ref=e11374]: Jabbar Travels
+                  - paragraph [ref=e11375]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11376]:
+                    - generic [ref=e11377]:
+                      - generic [ref=e11378]: "4.2"
+                      - text: /5
+                    - generic [ref=e11380]: 474 Ratings
+                - generic [ref=e11381]:
+                  - generic [ref=e11382]:
+                    - paragraph [ref=e11383]: 20:15
+                    - paragraph [ref=e11384]: Mehdipatnam
+                  - generic [ref=e11385]: 12h 45m
+                  - generic [ref=e11392]:
+                    - paragraph [ref=e11393]: 28th Nov
+                    - paragraph [ref=e11394]: 09:00
+                    - paragraph [ref=e11395]: Nigdi
+                - generic [ref=e11397]:
+                  - generic [ref=e11399]:
+                    - generic [ref=e11400]: ₹
+                    - generic [ref=e11401]: "942"
+                  - generic [ref=e11403]:
+                    - paragraph [ref=e11404]:
+                      - generic [ref=e11405]: 16 window seats
+                    - paragraph [ref=e11414]: Total 28 seats left
+                    - button "SELECT SEAT" [ref=e11416] [cursor=pointer]
+                - generic [ref=e11419]:
+                  - generic [ref=e11420]: People choice for
+                  - list [ref=e11422]:
+                    - listitem [ref=e11423]:
+                      - generic [ref=e11424]: • On Time
+                    - listitem [ref=e11425]:
+                      - generic [ref=e11426]: • Comfort score
+              - generic [ref=e11427]:
+                - generic [ref=e11428]: Live Tracking
+                - generic [ref=e11436]:
+                  - generic [ref=e11437] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11438] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11439] [cursor=pointer]
+            - generic [ref=e11442]:
+              - generic [ref=e11443]:
+                - generic [ref=e11444]:
+                  - paragraph [ref=e11445]: Laxmi Holidays Pvt Ltd
+                  - paragraph [ref=e11446]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11447]:
+                    - generic [ref=e11448]:
+                      - generic [ref=e11449]: "4.3"
+                      - text: /5
+                    - generic [ref=e11451]: 860 Ratings
+                - generic [ref=e11452]:
+                  - generic [ref=e11453]:
+                    - paragraph [ref=e11454]: 20:30
+                    - paragraph [ref=e11455]: Nampally
+                  - generic [ref=e11456]: 10h 30m
+                  - generic [ref=e11463]:
+                    - paragraph [ref=e11464]: 28th Nov
+                    - paragraph [ref=e11465]: 07:00
+                    - paragraph [ref=e11466]: Hadapsar
+                - generic [ref=e11468]:
+                  - generic [ref=e11470]:
+                    - generic [ref=e11471]: ₹
+                    - generic [ref=e11472]: "936"
+                  - generic [ref=e11474]:
+                    - paragraph [ref=e11475]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e11477] [cursor=pointer]
+                - generic [ref=e11480]:
+                  - generic [ref=e11481]: People choice for
+                  - list [ref=e11483]:
+                    - listitem [ref=e11484]:
+                      - generic [ref=e11485]: • Comfort score
+              - generic [ref=e11486]:
+                - generic [ref=e11487]: Live Tracking
+                - generic [ref=e11495]:
+                  - generic [ref=e11496] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11497] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11498] [cursor=pointer]
+            - generic [ref=e11501]:
+              - generic [ref=e11502]:
+                - generic [ref=e11503]:
+                  - paragraph [ref=e11504]: Dolphin Travel House
+                  - paragraph [ref=e11505]: Volvo 9600 Multi-Axle A/C Sleeper (2+1)
+                  - paragraph [ref=e11506]:
+                    - generic [ref=e11507]:
+                      - generic [ref=e11508]: "4.3"
+                      - text: /5
+                    - generic [ref=e11510]: 337 Ratings
+                - generic [ref=e11511]:
+                  - generic [ref=e11512]:
+                    - paragraph [ref=e11513]: 19:15
+                    - paragraph [ref=e11514]: Nampally
+                  - generic [ref=e11515]: 11h 15m
+                  - generic [ref=e11522]:
+                    - paragraph [ref=e11523]: 28th Nov
+                    - paragraph [ref=e11524]: 06:30
+                    - paragraph [ref=e11525]: Hadapsar
+                - generic [ref=e11527]:
+                  - generic [ref=e11529]:
+                    - generic [ref=e11530]: ₹
+                    - generic [ref=e11531]: "1531"
+                  - generic [ref=e11533]:
+                    - paragraph [ref=e11534]:
+                      - generic [ref=e11535]: 14 window seats
+                    - paragraph [ref=e11544]: Total 26 seats left
+                    - button "SELECT SEAT" [ref=e11546] [cursor=pointer]
+                - generic [ref=e11549]:
+                  - generic [ref=e11550]: People choice for
+                  - list [ref=e11552]:
+                    - listitem [ref=e11553]:
+                      - generic [ref=e11554]: • On Time
+                    - listitem [ref=e11555]:
+                      - generic [ref=e11556]: • Comfort score
+              - generic [ref=e11557]:
+                - generic [ref=e11558]: Live Tracking
+                - generic [ref=e11566]:
+                  - generic [ref=e11567] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11568] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11569] [cursor=pointer]
+            - generic [ref=e11572]:
+              - generic [ref=e11573]:
+                - generic [ref=e11574]:
+                  - paragraph [ref=e11575]: Prasanna - Purple Bus
+                  - paragraph [ref=e11576]: A/C Sleeper (2+1)
+                  - paragraph [ref=e11577]:
+                    - generic [ref=e11578]:
+                      - generic [ref=e11579]: "4"
+                      - text: /5
+                    - generic [ref=e11581]: 368 Ratings
+                - generic [ref=e11582]:
+                  - generic [ref=e11583]:
+                    - paragraph [ref=e11584]: 21:30
+                    - paragraph [ref=e11585]: Lakdikapul
+                  - generic [ref=e11586]: 12h 45m
+                  - generic [ref=e11593]:
+                    - paragraph [ref=e11594]: 28th Nov
+                    - paragraph [ref=e11595]: 10:15
+                    - paragraph [ref=e11596]: Nigdi
+                - generic [ref=e11598]:
+                  - generic [ref=e11600]:
+                    - generic [ref=e11601]: ₹
+                    - generic [ref=e11602]: "890"
+                  - generic [ref=e11604]:
+                    - paragraph [ref=e11605]:
+                      - generic [ref=e11606]: 21 window seats
+                    - paragraph [ref=e11615]: Total 36 seats left
+                    - button "SELECT SEAT" [ref=e11617] [cursor=pointer]
+              - generic [ref=e11620]:
+                - generic [ref=e11621]: Live Tracking
+                - generic [ref=e11629]:
+                  - generic [ref=e11630] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11631] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11632] [cursor=pointer]
+            - generic [ref=e11635]:
+              - generic [ref=e11636]:
+                - generic [ref=e11637]:
+                  - paragraph [ref=e11638]: Go Tour Travels and Holidays
+                  - paragraph [ref=e11639]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11640]:
+                    - generic [ref=e11641]:
+                      - generic [ref=e11642]: "4.2"
+                      - text: /5
+                    - generic [ref=e11644]: 391 Ratings
+                - generic [ref=e11645]:
+                  - generic [ref=e11646]:
+                    - paragraph [ref=e11647]: 20:15
+                    - paragraph [ref=e11648]: Miyapur
+                  - generic [ref=e11649]: 10h 45m
+                  - generic [ref=e11656]:
+                    - paragraph [ref=e11657]: 28th Nov
+                    - paragraph [ref=e11658]: 07:00
+                    - paragraph [ref=e11659]: Railway Station
+                - generic [ref=e11661]:
+                  - generic [ref=e11663]:
+                    - generic [ref=e11664]: ₹
+                    - generic [ref=e11665]: "1309"
+                  - generic [ref=e11667]:
+                    - paragraph [ref=e11668]: Total 32 seats left
+                    - button "SELECT SEAT" [ref=e11670] [cursor=pointer]
+                - generic [ref=e11673]:
+                  - generic [ref=e11674]: People choice for
+                  - list [ref=e11676]:
+                    - listitem [ref=e11677]:
+                      - generic [ref=e11678]: • New Bus
+                    - listitem [ref=e11679]:
+                      - generic [ref=e11680]: • Comfort score
+              - generic [ref=e11681]:
+                - generic [ref=e11682]: Live Tracking
+                - generic [ref=e11690]:
+                  - generic [ref=e11691] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11692] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11693] [cursor=pointer]
+            - generic [ref=e11696]:
+              - generic [ref=e11697]:
+                - generic [ref=e11698]:
+                  - paragraph [ref=e11699]: SL Travels
+                  - paragraph [ref=e11700]: A/C Sleeper (2+1)
+                  - paragraph [ref=e11701]:
+                    - generic [ref=e11702]:
+                      - generic [ref=e11703]: "4.3"
+                      - text: /5
+                    - generic [ref=e11705]: 121 Ratings
+                - generic [ref=e11706]:
+                  - generic [ref=e11707]:
+                    - paragraph [ref=e11708]: 18:05
+                    - paragraph [ref=e11709]: Afzalgunj
+                  - generic [ref=e11710]: 12h 55m
+                  - generic [ref=e11717]:
+                    - paragraph [ref=e11718]: 28th Nov
+                    - paragraph [ref=e11719]: 07:00
+                    - paragraph [ref=e11720]: Wakad
+                - generic [ref=e11722]:
+                  - generic [ref=e11724]:
+                    - generic [ref=e11725]: ₹
+                    - generic [ref=e11726]: "1369"
+                  - generic [ref=e11728]:
+                    - paragraph [ref=e11729]:
+                      - generic [ref=e11730]: 14 window seats
+                    - paragraph [ref=e11739]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e11741] [cursor=pointer]
+                - generic [ref=e11744]:
+                  - generic [ref=e11745]: People choice for
+                  - list [ref=e11747]:
+                    - listitem [ref=e11748]:
+                      - generic [ref=e11749]: • On Time
+              - generic [ref=e11750]:
+                - generic [ref=e11751]: Live Tracking
+                - generic [ref=e11759]:
+                  - generic [ref=e11760] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11761] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11762] [cursor=pointer]
+            - generic [ref=e11765]:
+              - generic [ref=e11766]:
+                - generic [ref=e11767]:
+                  - paragraph [ref=e11768]: IntrCity SmartBus
+                  - paragraph [ref=e11769]: A/C Sleeper (2+1)
+                  - paragraph [ref=e11770]:
+                    - generic [ref=e11771]:
+                      - generic [ref=e11772]: "4.2"
+                      - text: /5
+                    - generic [ref=e11774]: 165 Ratings
+                - generic [ref=e11775]:
+                  - generic [ref=e11776]:
+                    - paragraph [ref=e11777]: 20:45
+                    - paragraph [ref=e11778]: Isnapur
+                  - generic [ref=e11779]: 10h 20m
+                  - generic [ref=e11786]:
+                    - paragraph [ref=e11787]: 28th Nov
+                    - paragraph [ref=e11788]: 07:05
+                    - paragraph [ref=e11789]: Wakad
+                - generic [ref=e11791]:
+                  - generic [ref=e11793]:
+                    - generic [ref=e11794]: ₹
+                    - generic [ref=e11795]: "1359"
+                  - generic [ref=e11797]:
+                    - paragraph [ref=e11798]:
+                      - generic [ref=e11799]: 17 window seats
+                    - paragraph [ref=e11808]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e11810] [cursor=pointer]
+                - generic [ref=e11813]:
+                  - generic [ref=e11814]: People choice for
+                  - list [ref=e11816]:
+                    - listitem [ref=e11817]:
+                      - generic [ref=e11818]: • On Time
+                    - listitem [ref=e11819]:
+                      - generic [ref=e11820]: • Toilet
+                    - listitem [ref=e11821]:
+                      - generic [ref=e11822]: • New Bus
+                    - listitem [ref=e11823]:
+                      - generic [ref=e11824]: • Lounge
+              - generic [ref=e11825]:
+                - generic [ref=e11826]: Live Tracking
+                - generic [ref=e11834]:
+                  - generic [ref=e11835] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11836] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11837] [cursor=pointer]
+            - generic [ref=e11840]:
+              - generic [ref=e11841]:
+                - generic [ref=e11842]:
+                  - paragraph [ref=e11843]: IntrCity SmartBus.AQI
+                  - paragraph [ref=e11844]: AC Sleeper (2+1)
+                  - paragraph [ref=e11845]:
+                    - generic [ref=e11846]:
+                      - generic [ref=e11847]: "4.3"
+                      - text: /5
+                    - generic [ref=e11849]: 95 Ratings
+                - generic [ref=e11850]:
+                  - generic [ref=e11851]:
+                    - paragraph [ref=e11852]: 19:15
+                    - paragraph [ref=e11853]: Isnapur
+                  - generic [ref=e11854]: 10h 35m
+                  - generic [ref=e11861]:
+                    - paragraph [ref=e11862]: 28th Nov
+                    - paragraph [ref=e11863]: 05:50
+                    - paragraph [ref=e11864]: Wakad
+                - generic [ref=e11866]:
+                  - generic [ref=e11868]:
+                    - generic [ref=e11869]: ₹
+                    - generic [ref=e11870]: "1249"
+                  - generic [ref=e11872]:
+                    - paragraph [ref=e11873]:
+                      - generic [ref=e11874]: 12 window seats
+                    - paragraph [ref=e11883]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e11885] [cursor=pointer]
+                - generic [ref=e11888]:
+                  - generic [ref=e11889]: People choice for
+                  - list [ref=e11891]:
+                    - listitem [ref=e11892]:
+                      - generic [ref=e11893]: • On Time
+                    - listitem [ref=e11894]:
+                      - generic [ref=e11895]: • Toilet
+                    - listitem [ref=e11896]:
+                      - generic [ref=e11897]: • Lounge
+              - generic [ref=e11898]:
+                - generic [ref=e11899]: Live Tracking
+                - generic [ref=e11907]:
+                  - generic [ref=e11908] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11909] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11910] [cursor=pointer]
+            - generic [ref=e11913]:
+              - generic [ref=e11914]:
+                - generic [ref=e11915]:
+                  - paragraph [ref=e11916]: Jabbar Travels
+                  - paragraph [ref=e11917]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e11918]:
+                    - generic [ref=e11919]:
+                      - generic [ref=e11920]: "4.1"
+                      - text: /5
+                    - generic [ref=e11922]: 316 Ratings
+                - generic [ref=e11923]:
+                  - generic [ref=e11924]:
+                    - paragraph [ref=e11925]: 19:40
+                    - paragraph [ref=e11926]: Mehdipatnam
+                  - generic [ref=e11927]: 11h 5m
+                  - generic [ref=e11934]:
+                    - paragraph [ref=e11935]: 28th Nov
+                    - paragraph [ref=e11936]: 06:45
+                    - paragraph [ref=e11937]: Hadapsar
+                - generic [ref=e11939]:
+                  - generic [ref=e11941]:
+                    - generic [ref=e11942]: ₹
+                    - generic [ref=e11943]: "1301"
+                  - generic [ref=e11945]:
+                    - paragraph [ref=e11946]:
+                      - generic [ref=e11947]: 18 window seats
+                    - paragraph [ref=e11956]: Total 31 seats left
+                    - button "SELECT SEAT" [ref=e11958] [cursor=pointer]
+                - generic [ref=e11961]:
+                  - generic [ref=e11962]: People choice for
+                  - list [ref=e11964]:
+                    - listitem [ref=e11965]:
+                      - generic [ref=e11966]: • On Time
+                    - listitem [ref=e11967]:
+                      - generic [ref=e11968]: • Comfort score
+              - generic [ref=e11969]:
+                - generic [ref=e11970]: Live Tracking
+                - generic [ref=e11978]:
+                  - generic [ref=e11979] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e11980] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e11981] [cursor=pointer]
+            - generic [ref=e11984]:
+              - generic [ref=e11985]:
+                - generic [ref=e11986]:
+                  - paragraph [ref=e11987]: IntrCity SmartBus
+                  - paragraph [ref=e11988]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e11989]:
+                    - generic [ref=e11990]:
+                      - generic [ref=e11991]: "4.1"
+                      - text: /5
+                    - generic [ref=e11993]: 847 Ratings
+                - generic [ref=e11994]:
+                  - generic [ref=e11995]:
+                    - paragraph [ref=e11996]: 22:20
+                    - paragraph [ref=e11997]: Isnapur
+                  - generic [ref=e11998]: 8h 0m
+                  - generic [ref=e12005]:
+                    - paragraph [ref=e12006]: 28th Nov
+                    - paragraph [ref=e12007]: 06:20
+                    - paragraph [ref=e12008]: Others
+                - generic [ref=e12010]:
+                  - generic [ref=e12012]:
+                    - generic [ref=e12013]: ₹
+                    - generic [ref=e12014]: "869"
+                  - generic [ref=e12016]:
+                    - paragraph [ref=e12017]:
+                      - generic [ref=e12018]: 12 window seats
+                    - paragraph [ref=e12027]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e12029] [cursor=pointer]
+                - generic [ref=e12032]:
+                  - generic [ref=e12033]: People choice for
+                  - list [ref=e12035]:
+                    - listitem [ref=e12036]:
+                      - generic [ref=e12037]: • Toilet
+                    - listitem [ref=e12038]:
+                      - generic [ref=e12039]: • New Bus
+                    - listitem [ref=e12040]:
+                      - generic [ref=e12041]: • Lounge
+                    - listitem [ref=e12042]:
+                      - generic [ref=e12043]: • Comfort score
+              - generic [ref=e12044]:
+                - generic [ref=e12045]: Live Tracking
+                - generic [ref=e12053]:
+                  - generic [ref=e12054] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12055] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12056] [cursor=pointer]
+            - generic [ref=e12059]:
+              - generic [ref=e12060]:
+                - generic [ref=e12061]:
+                  - paragraph [ref=e12062]: zingbus plus
+                  - paragraph [ref=e12063]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e12064]:
+                    - generic [ref=e12065]:
+                      - generic [ref=e12066]: "4.5"
+                      - text: /5
+                    - generic [ref=e12068]: 26 Ratings
+                - generic [ref=e12069]:
+                  - generic [ref=e12070]:
+                    - paragraph [ref=e12071]: 19:30
+                    - paragraph [ref=e12072]: Zaheerabad
+                  - generic [ref=e12073]: 8h 5m
+                  - generic [ref=e12080]:
+                    - paragraph [ref=e12081]: 28th Nov
+                    - paragraph [ref=e12082]: 03:35
+                    - paragraph [ref=e12083]: Hadapsar
+                - generic [ref=e12085]:
+                  - generic [ref=e12086]:
+                    - generic [ref=e12087]:
+                      - generic [ref=e12088]: ₹
+                      - generic [ref=e12089]: "2709"
+                    - paragraph [ref=e12090]: ₹3097
+                    - generic [ref=e12091]: goDeal Applied
+                  - generic [ref=e12096]:
+                    - paragraph [ref=e12097]:
+                      - generic [ref=e12098]: 12 window seats
+                    - paragraph [ref=e12107]: Total 20 seats left
+                    - button "SELECT SEAT" [ref=e12109] [cursor=pointer]
+                - generic [ref=e12112]:
+                  - generic [ref=e12113]: People choice for
+                  - list [ref=e12115]:
+                    - listitem [ref=e12116]:
+                      - generic [ref=e12117]: • On Time
+                    - listitem [ref=e12118]:
+                      - generic [ref=e12119]: • New Bus
+              - generic [ref=e12120]:
+                - generic [ref=e12121]: Live Tracking
+                - generic [ref=e12129]:
+                  - generic [ref=e12130] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12131] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12132] [cursor=pointer]
+            - generic [ref=e12135]:
+              - generic [ref=e12136]:
+                - generic [ref=e12137]:
+                  - paragraph [ref=e12138]: Go Tour Travels and Holidays
+                  - paragraph [ref=e12139]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12140]:
+                    - generic [ref=e12141]:
+                      - generic [ref=e12142]: "4.2"
+                      - text: /5
+                    - generic [ref=e12144]: 398 Ratings
+                - generic [ref=e12145]:
+                  - generic [ref=e12146]:
+                    - paragraph [ref=e12147]: 21:30
+                    - paragraph [ref=e12148]: Chanda Nagar
+                  - generic [ref=e12149]: 10h 0m
+                  - generic [ref=e12156]:
+                    - paragraph [ref=e12157]: 28th Nov
+                    - paragraph [ref=e12158]: 07:30
+                    - paragraph [ref=e12159]: Railway Station
+                - generic [ref=e12161]:
+                  - generic [ref=e12163]:
+                    - generic [ref=e12164]: ₹
+                    - generic [ref=e12165]: "1209"
+                  - generic [ref=e12167]:
+                    - paragraph [ref=e12168]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e12170] [cursor=pointer]
+                - generic [ref=e12173]:
+                  - generic [ref=e12174]: People choice for
+                  - list [ref=e12176]:
+                    - listitem [ref=e12177]:
+                      - generic [ref=e12178]: • New Bus
+                    - listitem [ref=e12179]:
+                      - generic [ref=e12180]: • Comfort score
+              - generic [ref=e12181]:
+                - generic [ref=e12182]: Live Tracking
+                - generic [ref=e12190]:
+                  - generic [ref=e12191] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12192] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12193] [cursor=pointer]
+            - generic [ref=e12196]:
+              - generic [ref=e12197]:
+                - generic [ref=e12198]:
+                  - paragraph [ref=e12199]: IntrCity SmartBus
+                  - paragraph [ref=e12200]: AC Sleeper (2+1)
+                  - paragraph [ref=e12201]:
+                    - generic [ref=e12202]:
+                      - generic [ref=e12203]: "4.1"
+                      - text: /5
+                    - generic [ref=e12205]: 225 Ratings
+                - generic [ref=e12206]:
+                  - generic [ref=e12207]:
+                    - paragraph [ref=e12208]: 20:00
+                    - paragraph [ref=e12209]: Isnapur
+                  - generic [ref=e12210]: 10h 35m
+                  - generic [ref=e12217]:
+                    - paragraph [ref=e12218]: 28th Nov
+                    - paragraph [ref=e12219]: 06:35
+                    - paragraph [ref=e12220]: Wakad
+                - generic [ref=e12222]:
+                  - generic [ref=e12224]:
+                    - generic [ref=e12225]: ₹
+                    - generic [ref=e12226]: "1269"
+                  - generic [ref=e12228]:
+                    - paragraph [ref=e12229]:
+                      - generic [ref=e12230]: 17 window seats
+                    - paragraph [ref=e12239]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e12241] [cursor=pointer]
+                - generic [ref=e12244]:
+                  - generic [ref=e12245]: People choice for
+                  - list [ref=e12247]:
+                    - listitem [ref=e12248]:
+                      - generic [ref=e12249]: • Toilet
+                    - listitem [ref=e12250]:
+                      - generic [ref=e12251]: • Comfort score
+                    - listitem [ref=e12252]:
+                      - generic [ref=e12253]: • Lounge
+              - generic [ref=e12254]:
+                - generic [ref=e12255]: Live Tracking
+                - generic [ref=e12263]:
+                  - generic [ref=e12264] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12265] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12266] [cursor=pointer]
+            - generic [ref=e12269]:
+              - generic [ref=e12270]:
+                - generic [ref=e12271]:
+                  - paragraph [ref=e12272]: JAGUAR TRAVELS
+                  - paragraph [ref=e12273]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12274]:
+                    - generic [ref=e12275]:
+                      - generic [ref=e12276]: "4.2"
+                      - text: /5
+                    - generic [ref=e12278]: 516 Ratings
+                - generic [ref=e12279]:
+                  - generic [ref=e12280]:
+                    - paragraph [ref=e12281]: 21:45
+                    - paragraph [ref=e12282]: Lakdikapul
+                  - generic [ref=e12283]: 9h 45m
+                  - generic [ref=e12290]:
+                    - paragraph [ref=e12291]: 28th Nov
+                    - paragraph [ref=e12292]: 07:30
+                    - paragraph [ref=e12293]: Aundh
+                - generic [ref=e12295]:
+                  - generic [ref=e12297]:
+                    - generic [ref=e12298]: ₹
+                    - generic [ref=e12299]: "2000"
+                  - generic [ref=e12301]:
+                    - paragraph [ref=e12302]:
+                      - generic [ref=e12303]: 16 window seats
+                    - paragraph [ref=e12312]: Total 26 seats left
+                    - button "SELECT SEAT" [ref=e12314] [cursor=pointer]
+                - generic [ref=e12317]:
+                  - generic [ref=e12318]: People choice for
+                  - list [ref=e12320]:
+                    - listitem [ref=e12321]:
+                      - generic [ref=e12322]: • Comfort score
+              - generic [ref=e12323]:
+                - generic [ref=e12324]: Live Tracking
+                - generic [ref=e12332]:
+                  - generic [ref=e12333] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12334] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12335] [cursor=pointer]
+            - generic [ref=e12338]:
+              - generic [ref=e12339]:
+                - generic [ref=e12340]:
+                  - paragraph [ref=e12341]: R National Travels
+                  - paragraph [ref=e12342]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e12343]:
+                    - generic [ref=e12344]:
+                      - generic [ref=e12345]: "4.2"
+                      - text: /5
+                    - generic [ref=e12347]: 365 Ratings
+                - generic [ref=e12348]:
+                  - generic [ref=e12349]:
+                    - paragraph [ref=e12350]: 23:50
+                    - paragraph [ref=e12351]: Moosapet
+                  - generic [ref=e12352]: 9h 40m
+                  - generic [ref=e12359]:
+                    - paragraph [ref=e12360]: 28th Nov
+                    - paragraph [ref=e12361]: 09:30
+                    - paragraph [ref=e12362]: Uruli Kanchan
+                - generic [ref=e12364]:
+                  - generic [ref=e12366]:
+                    - generic [ref=e12367]: ₹
+                    - generic [ref=e12368]: "1790"
+                  - generic [ref=e12370]:
+                    - paragraph [ref=e12371]:
+                      - generic [ref=e12372]: 16 window seats
+                    - paragraph [ref=e12381]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e12383] [cursor=pointer]
+              - generic [ref=e12386]:
+                - generic [ref=e12387]: Live Tracking
+                - generic [ref=e12395]:
+                  - generic [ref=e12396] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12397] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12398] [cursor=pointer]
+            - generic [ref=e12401]:
+              - generic [ref=e12402]:
+                - generic [ref=e12403]:
+                  - paragraph [ref=e12404]: R National Travels
+                  - paragraph [ref=e12405]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e12406]:
+                    - generic [ref=e12407]:
+                      - generic [ref=e12408]: "4"
+                      - text: /5
+                    - generic [ref=e12410]: 156 Ratings
+                - generic [ref=e12411]:
+                  - generic [ref=e12412]:
+                    - paragraph [ref=e12413]: 23:12
+                    - paragraph [ref=e12414]: Miyapur
+                  - generic [ref=e12415]: 11h 18m
+                  - generic [ref=e12422]:
+                    - paragraph [ref=e12423]: 28th Nov
+                    - paragraph [ref=e12424]: 10:30
+                    - paragraph [ref=e12425]: Wakad
+                - generic [ref=e12427]:
+                  - generic [ref=e12429]:
+                    - generic [ref=e12430]: ₹
+                    - generic [ref=e12431]: "1690"
+                  - generic [ref=e12433]:
+                    - paragraph [ref=e12434]:
+                      - generic [ref=e12435]: 19 window seats
+                    - paragraph [ref=e12444]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e12446] [cursor=pointer]
+                - generic [ref=e12449]:
+                  - generic [ref=e12450]: People choice for
+                  - list [ref=e12452]:
+                    - listitem [ref=e12453]:
+                      - generic [ref=e12454]: • Comfort score
+              - generic [ref=e12455]:
+                - generic [ref=e12456]: Live Tracking
+                - generic [ref=e12464]:
+                  - generic [ref=e12465] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12466] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12467] [cursor=pointer]
+            - generic [ref=e12470]:
+              - generic [ref=e12471]:
+                - generic [ref=e12472]:
+                  - paragraph [ref=e12473]: Gajal Tours and Travels
+                  - paragraph [ref=e12474]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12475]:
+                    - generic [ref=e12476]:
+                      - generic [ref=e12477]: "4"
+                      - text: /5
+                    - generic [ref=e12479]: 114 Ratings
+                - generic [ref=e12480]:
+                  - generic [ref=e12481]:
+                    - paragraph [ref=e12482]: 21:00
+                    - paragraph [ref=e12483]: Lakdikapul
+                  - generic [ref=e12484]: 10h 30m
+                  - generic [ref=e12491]:
+                    - paragraph [ref=e12492]: 28th Nov
+                    - paragraph [ref=e12493]: 07:30
+                    - paragraph [ref=e12494]: Railway Station
+                - generic [ref=e12496]:
+                  - generic [ref=e12498]:
+                    - generic [ref=e12499]: ₹
+                    - generic [ref=e12500]: "1630"
+                  - generic [ref=e12502]:
+                    - paragraph [ref=e12503]:
+                      - generic [ref=e12504]: 14 window seats
+                    - paragraph [ref=e12513]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e12515] [cursor=pointer]
+                - generic [ref=e12518]:
+                  - generic [ref=e12519]: People choice for
+                  - list [ref=e12521]:
+                    - listitem [ref=e12522]:
+                      - generic [ref=e12523]: • On Time
+              - generic [ref=e12524]:
+                - generic [ref=e12525]: Live Tracking
+                - generic [ref=e12533]:
+                  - generic [ref=e12534] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12535] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12536] [cursor=pointer]
+            - generic [ref=e12539]:
+              - generic [ref=e12540]:
+                - generic [ref=e12541]:
+                  - paragraph [ref=e12542]: Dolphin Travel House
+                  - paragraph [ref=e12543]: Mercedes Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e12544]:
+                    - generic [ref=e12545]:
+                      - generic [ref=e12546]: "4"
+                      - text: /5
+                    - generic [ref=e12548]: 84 Ratings
+                - generic [ref=e12549]:
+                  - generic [ref=e12550]:
+                    - paragraph [ref=e12551]: 20:00
+                    - paragraph [ref=e12552]: Nampally
+                  - generic [ref=e12553]: 12h 45m
+                  - generic [ref=e12560]:
+                    - paragraph [ref=e12561]: 28th Nov
+                    - paragraph [ref=e12562]: 08:45
+                    - paragraph [ref=e12563]: Nigdi
+                - generic [ref=e12565]:
+                  - generic [ref=e12567]:
+                    - generic [ref=e12568]: ₹
+                    - generic [ref=e12569]: "1250"
+                  - generic [ref=e12571]:
+                    - paragraph [ref=e12572]:
+                      - generic [ref=e12573]: 12 window seats
+                    - paragraph [ref=e12582]: Total 21 seats left
+                    - button "SELECT SEAT" [ref=e12584] [cursor=pointer]
+              - generic [ref=e12587]:
+                - generic [ref=e12588]: Live Tracking
+                - generic [ref=e12596]:
+                  - generic [ref=e12597] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12598] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12599] [cursor=pointer]
+            - generic [ref=e12602]:
+              - generic [ref=e12603]:
+                - generic [ref=e12604]:
+                  - paragraph [ref=e12605]: VRL Travels
+                  - paragraph [ref=e12606]: Volvo 9600 Multi-Axle A/C Sleeper (2+1)
+                  - paragraph [ref=e12607]:
+                    - generic [ref=e12608]:
+                      - generic [ref=e12609]: "4"
+                      - text: /5
+                    - generic [ref=e12611]: 46 Ratings
+                - generic [ref=e12612]:
+                  - generic [ref=e12613]:
+                    - paragraph [ref=e12614]: 18:00
+                    - paragraph [ref=e12615]: Lakdikapul
+                  - generic [ref=e12616]: 11h 15m
+                  - generic [ref=e12623]:
+                    - paragraph [ref=e12624]: 28th Nov
+                    - paragraph [ref=e12625]: 05:15
+                    - paragraph [ref=e12626]: Swargate
+                - generic [ref=e12628]:
+                  - generic [ref=e12630]:
+                    - generic [ref=e12631]: ₹
+                    - generic [ref=e12632]: "2000"
+                  - generic [ref=e12634]:
+                    - paragraph [ref=e12635]:
+                      - generic [ref=e12636]: 13 window seats
+                    - paragraph [ref=e12645]: Total 26 seats left
+                    - button "SELECT SEAT" [ref=e12647] [cursor=pointer]
+              - generic [ref=e12650]:
+                - generic [ref=e12651]: Live Tracking
+                - generic [ref=e12659]:
+                  - generic [ref=e12660] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12661] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12662] [cursor=pointer]
+            - generic [ref=e12665]:
+              - generic [ref=e12666]:
+                - generic [ref=e12667]:
+                  - paragraph [ref=e12668]: BTR Travels
+                  - paragraph [ref=e12669]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12670]:
+                    - generic [ref=e12671]:
+                      - generic [ref=e12672]: "3.9"
+                      - text: /5
+                    - generic [ref=e12674]: 417 Ratings
+                - generic [ref=e12675]:
+                  - generic [ref=e12676]:
+                    - paragraph [ref=e12677]: 21:50
+                    - paragraph [ref=e12678]: Mehdipatnam
+                  - generic [ref=e12679]: 10h 40m
+                  - generic [ref=e12686]:
+                    - paragraph [ref=e12687]: 28th Nov
+                    - paragraph [ref=e12688]: 08:30
+                    - paragraph [ref=e12689]: Hadapsar
+                - generic [ref=e12691]:
+                  - generic [ref=e12693]:
+                    - generic [ref=e12694]: ₹
+                    - generic [ref=e12695]: "2299"
+                  - generic [ref=e12697]:
+                    - paragraph [ref=e12698]:
+                      - generic [ref=e12699]: 17 window seats
+                    - paragraph [ref=e12708]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e12710] [cursor=pointer]
+                - generic [ref=e12713]:
+                  - generic [ref=e12714]: People choice for
+                  - list [ref=e12716]:
+                    - listitem [ref=e12717]:
+                      - generic [ref=e12718]: • Comfort score
+              - generic [ref=e12719]:
+                - generic [ref=e12720]: Live Tracking
+                - generic [ref=e12728]:
+                  - generic [ref=e12729] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12730] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12731] [cursor=pointer]
+            - generic [ref=e12734]:
+              - generic [ref=e12735]:
+                - generic [ref=e12736]:
+                  - paragraph [ref=e12737]: Dolphin Travel House
+                  - paragraph [ref=e12738]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e12739]:
+                    - generic [ref=e12740]:
+                      - generic [ref=e12741]: "3.8"
+                      - text: /5
+                    - generic [ref=e12743]: 85 Ratings
+                - generic [ref=e12744]:
+                  - generic [ref=e12745]:
+                    - paragraph [ref=e12746]: 22:15
+                    - paragraph [ref=e12747]: Nampally
+                  - generic [ref=e12748]: 11h 30m
+                  - generic [ref=e12755]:
+                    - paragraph [ref=e12756]: 28th Nov
+                    - paragraph [ref=e12757]: 09:45
+                    - paragraph [ref=e12758]: Hadapsar
+                - generic [ref=e12760]:
+                  - generic [ref=e12762]:
+                    - generic [ref=e12763]: ₹
+                    - generic [ref=e12764]: "1391"
+                  - generic [ref=e12766]:
+                    - paragraph [ref=e12767]:
+                      - generic [ref=e12768]: 17 window seats
+                    - paragraph [ref=e12777]: Total 30 seats left
+                    - button "SELECT SEAT" [ref=e12779] [cursor=pointer]
+              - generic [ref=e12783]:
+                - generic [ref=e12784] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e12785] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e12786] [cursor=pointer]
+            - generic [ref=e12789]:
+              - generic [ref=e12790]:
+                - generic [ref=e12791]:
+                  - paragraph [ref=e12792]: NexoBus
+                  - paragraph [ref=e12793]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e12794]:
+                    - generic [ref=e12795]:
+                      - generic [ref=e12796]: "4"
+                      - text: /5
+                    - generic [ref=e12798]: 11 Ratings
+                - generic [ref=e12799]:
+                  - generic [ref=e12800]:
+                    - paragraph [ref=e12801]: 18:05
+                    - paragraph [ref=e12802]: Miyapur
+                  - generic [ref=e12803]: 10h 15m
+                  - generic [ref=e12810]:
+                    - paragraph [ref=e12811]: 28th Nov
+                    - paragraph [ref=e12812]: 04:20
+                    - paragraph [ref=e12813]: Hadapsar
+                - generic [ref=e12815]:
+                  - generic [ref=e12816]:
+                    - generic [ref=e12817]:
+                      - generic [ref=e12818]: ₹
+                      - generic [ref=e12819]: "1485"
+                    - paragraph [ref=e12820]: ₹1650
+                    - generic [ref=e12821]: goDeal Applied
+                  - generic [ref=e12826]:
+                    - paragraph [ref=e12827]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e12829] [cursor=pointer]
+                - generic [ref=e12832]:
+                  - generic [ref=e12833]: People choice for
+                  - list [ref=e12835]:
+                    - listitem [ref=e12836]:
+                      - generic [ref=e12837]: • Toilet
+                    - listitem [ref=e12838]:
+                      - generic [ref=e12839]: • New Bus
+              - generic [ref=e12840]:
+                - generic [ref=e12841]: Live Tracking
+                - generic [ref=e12849]:
+                  - generic [ref=e12850] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12851] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12852] [cursor=pointer]
+            - generic [ref=e12855]:
+              - generic [ref=e12856]:
+                - generic [ref=e12857]:
+                  - paragraph [ref=e12858]: King Luxuries
+                  - paragraph [ref=e12859]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12860]:
+                    - generic [ref=e12861]:
+                      - generic [ref=e12862]: "3.9"
+                      - text: /5
+                    - generic [ref=e12864]: 321 Ratings
+                - generic [ref=e12865]:
+                  - generic [ref=e12866]:
+                    - paragraph [ref=e12867]: 20:40
+                    - paragraph [ref=e12868]: LB Nagar
+                  - generic [ref=e12869]: 10h 40m
+                  - generic [ref=e12876]:
+                    - paragraph [ref=e12877]: 28th Nov
+                    - paragraph [ref=e12878]: 07:20
+                    - paragraph [ref=e12879]: Yavat
+                - generic [ref=e12881]:
+                  - generic [ref=e12882]:
+                    - generic [ref=e12883]:
+                      - generic [ref=e12884]: ₹
+                      - generic [ref=e12885]: "1320"
+                    - paragraph [ref=e12886]: ₹1466
+                    - generic [ref=e12887]: Login to unlock this price
+                  - generic [ref=e12892]:
+                    - paragraph [ref=e12893]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e12895] [cursor=pointer]
+                - generic [ref=e12898]:
+                  - generic [ref=e12899]: People choice for
+                  - list [ref=e12901]:
+                    - listitem [ref=e12902]:
+                      - generic [ref=e12903]: • Comfort score
+                    - listitem [ref=e12904]:
+                      - generic [ref=e12905]: • Direct Bus
+              - generic [ref=e12906]:
+                - generic [ref=e12907]: Live Tracking
+                - generic [ref=e12915]:
+                  - generic [ref=e12916] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12917] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12918] [cursor=pointer]
+            - generic [ref=e12921]:
+              - generic [ref=e12922]:
+                - generic [ref=e12923]:
+                  - paragraph [ref=e12924]: IntrCity SmartBus
+                  - paragraph [ref=e12925]: A/C Sleeper (2+1)
+                  - paragraph [ref=e12926]:
+                    - generic [ref=e12927]:
+                      - generic [ref=e12928]: "3.8"
+                      - text: /5
+                    - generic [ref=e12930]: 44 Ratings
+                - generic [ref=e12931]:
+                  - generic [ref=e12932]:
+                    - paragraph [ref=e12933]: 21:10
+                    - paragraph [ref=e12934]: Patancheru
+                  - generic [ref=e12935]: 10h 35m
+                  - generic [ref=e12942]:
+                    - paragraph [ref=e12943]: 28th Nov
+                    - paragraph [ref=e12944]: 07:45
+                    - paragraph [ref=e12945]: Wakad
+                - generic [ref=e12947]:
+                  - generic [ref=e12949]:
+                    - generic [ref=e12950]: ₹
+                    - generic [ref=e12951]: "1419"
+                  - generic [ref=e12953]:
+                    - paragraph [ref=e12954]:
+                      - generic [ref=e12955]: 15 window seats
+                    - paragraph [ref=e12964]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e12966] [cursor=pointer]
+              - generic [ref=e12969]:
+                - generic [ref=e12970]: Live Tracking
+                - generic [ref=e12978]:
+                  - generic [ref=e12979] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e12980] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e12981] [cursor=pointer]
+            - generic [ref=e12984]:
+              - generic [ref=e12985]:
+                - generic [ref=e12986]:
+                  - paragraph [ref=e12987]: Dolphin Travel House
+                  - paragraph [ref=e12988]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e12989]:
+                    - generic [ref=e12990]:
+                      - generic [ref=e12991]: "3.7"
+                      - text: /5
+                    - generic [ref=e12993]: 278 Ratings
+                - generic [ref=e12994]:
+                  - generic [ref=e12995]:
+                    - paragraph [ref=e12996]: 23:00
+                    - paragraph [ref=e12997]: Nampally
+                  - generic [ref=e12998]: 11h 0m
+                  - generic [ref=e13005]:
+                    - paragraph [ref=e13006]: 28th Nov
+                    - paragraph [ref=e13007]: 10:00
+                    - paragraph [ref=e13008]: Hadapsar
+                - generic [ref=e13010]:
+                  - generic [ref=e13012]:
+                    - generic [ref=e13013]: ₹
+                    - generic [ref=e13014]: "1261"
+                  - generic [ref=e13016]:
+                    - paragraph [ref=e13017]:
+                      - generic [ref=e13018]: 17 window seats
+                    - paragraph [ref=e13027]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e13029] [cursor=pointer]
+                - generic [ref=e13032]:
+                  - generic [ref=e13033]: People choice for
+                  - list [ref=e13035]:
+                    - listitem [ref=e13036]:
+                      - generic [ref=e13037]: • Toilet
+                    - listitem [ref=e13038]:
+                      - generic [ref=e13039]: • New Bus
+              - generic [ref=e13040]:
+                - generic [ref=e13041]: Live Tracking
+                - generic [ref=e13049]:
+                  - generic [ref=e13050] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13051] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13052] [cursor=pointer]
+            - generic [ref=e13055]:
+              - generic [ref=e13056]:
+                - generic [ref=e13057]:
+                  - paragraph [ref=e13058]: ATR Tours Travel
+                  - paragraph [ref=e13059]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e13060]:
+                    - generic [ref=e13061]:
+                      - generic [ref=e13062]: "3.7"
+                      - text: /5
+                - generic [ref=e13063]:
+                  - generic [ref=e13064]:
+                    - paragraph [ref=e13065]: 22:25
+                    - paragraph [ref=e13066]: Miyapur
+                  - generic [ref=e13067]: 10h 35m
+                  - generic [ref=e13074]:
+                    - paragraph [ref=e13075]: 28th Nov
+                    - paragraph [ref=e13076]: 09:00
+                    - paragraph [ref=e13077]: Wakad
+                - generic [ref=e13079]:
+                  - generic [ref=e13081]:
+                    - generic [ref=e13082]: ₹
+                    - generic [ref=e13083]: "1990"
+                  - generic [ref=e13085]:
+                    - paragraph [ref=e13086]:
+                      - generic [ref=e13087]: 16 window seats
+                    - paragraph [ref=e13096]: Total 30 seats left
+                    - button "SELECT SEAT" [ref=e13098] [cursor=pointer]
+              - generic [ref=e13102]:
+                - generic [ref=e13103] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e13104] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e13105] [cursor=pointer]
+            - generic [ref=e13108]:
+              - generic [ref=e13109]:
+                - generic [ref=e13110]:
+                  - paragraph [ref=e13111]: Rahul Travels
+                  - paragraph [ref=e13112]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e13113]:
+                    - generic [ref=e13114]:
+                      - generic [ref=e13115]: "3.5"
+                      - text: /5
+                    - generic [ref=e13117]: 96 Ratings
+                - generic [ref=e13118]:
+                  - generic [ref=e13119]:
+                    - paragraph [ref=e13120]: 18:30
+                    - paragraph [ref=e13121]: Afzalgunj
+                  - generic [ref=e13122]: 12h 0m
+                  - generic [ref=e13129]:
+                    - paragraph [ref=e13130]: 28th Nov
+                    - paragraph [ref=e13131]: 06:30
+                    - paragraph [ref=e13132]: Hadapsar
+                - generic [ref=e13134]:
+                  - generic [ref=e13136]:
+                    - generic [ref=e13137]: ₹
+                    - generic [ref=e13138]: "1700"
+                  - generic [ref=e13140]:
+                    - paragraph [ref=e13141]:
+                      - generic [ref=e13142]: 23 window seats
+                    - paragraph [ref=e13151]: Total 36 seats left
+                    - button "SELECT SEAT" [ref=e13153] [cursor=pointer]
+              - generic [ref=e13156]:
+                - generic [ref=e13157]: Live Tracking
+                - generic [ref=e13165]:
+                  - generic [ref=e13166] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13167] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13168] [cursor=pointer]
+            - generic [ref=e13171]:
+              - generic [ref=e13172]:
+                - generic [ref=e13173]:
+                  - paragraph [ref=e13174]: IntrCity SmartBus
+                  - paragraph [ref=e13175]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e13176]:
+                    - generic [ref=e13177]:
+                      - generic [ref=e13178]: "3.8"
+                      - text: /5
+                    - generic [ref=e13180]: 117 Ratings
+                - generic [ref=e13181]:
+                  - generic [ref=e13182]:
+                    - paragraph [ref=e13183]: 18:30
+                    - paragraph [ref=e13184]: Isnapur
+                  - generic [ref=e13185]: 10h 35m
+                  - generic [ref=e13192]:
+                    - paragraph [ref=e13193]: 28th Nov
+                    - paragraph [ref=e13194]: 05:05
+                    - paragraph [ref=e13195]: Wakad
+                - generic [ref=e13197]:
+                  - generic [ref=e13199]:
+                    - generic [ref=e13200]: ₹
+                    - generic [ref=e13201]: "1549"
+                  - generic [ref=e13203]:
+                    - paragraph [ref=e13204]:
+                      - generic [ref=e13205]: 11 window seats
+                    - paragraph [ref=e13214]: Total 19 seats left
+                    - button "SELECT SEAT" [ref=e13216] [cursor=pointer]
+                - generic [ref=e13219]:
+                  - generic [ref=e13220]: People choice for
+                  - list [ref=e13222]:
+                    - listitem [ref=e13223]:
+                      - generic [ref=e13224]: • Toilet
+                    - listitem [ref=e13225]:
+                      - generic [ref=e13226]: • Lounge
+              - generic [ref=e13227]:
+                - generic [ref=e13228]: Live Tracking
+                - generic [ref=e13236]:
+                  - generic [ref=e13237] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13238] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13239] [cursor=pointer]
+            - generic [ref=e13242]:
+              - generic [ref=e13243]:
+                - generic [ref=e13244]:
+                  - paragraph [ref=e13245]: Ramana Tours And Travels
+                  - paragraph [ref=e13246]: A/C Sleeper (2+1)
+                  - paragraph [ref=e13247]:
+                    - generic [ref=e13248]:
+                      - generic [ref=e13249]: "3.6"
+                      - text: /5
+                    - generic [ref=e13251]: 521 Ratings
+                - generic [ref=e13252]:
+                  - generic [ref=e13253]:
+                    - paragraph [ref=e13254]: 21:30
+                    - paragraph [ref=e13255]: Bhel
+                  - generic [ref=e13256]: 10h 20m
+                  - generic [ref=e13263]:
+                    - paragraph [ref=e13264]: 28th Nov
+                    - paragraph [ref=e13265]: 07:50
+                    - paragraph [ref=e13266]: Railway Station
+                - generic [ref=e13268]:
+                  - generic [ref=e13270]:
+                    - generic [ref=e13271]: ₹
+                    - generic [ref=e13272]: "1189"
+                  - generic [ref=e13274]:
+                    - paragraph [ref=e13275]:
+                      - generic [ref=e13276]: 13 window seats
+                    - paragraph [ref=e13285]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e13287] [cursor=pointer]
+              - generic [ref=e13291]:
+                - generic [ref=e13292] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e13293] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e13294] [cursor=pointer]
+            - generic [ref=e13297]:
+              - generic [ref=e13298]:
+                - generic [ref=e13299]:
+                  - paragraph [ref=e13300]: JAGUAR TRAVELS
+                  - paragraph [ref=e13301]: A/C Sleeper (2+1)
+                  - paragraph [ref=e13302]:
+                    - generic [ref=e13303]:
+                      - generic [ref=e13304]: "3.4"
+                      - text: /5
+                    - generic [ref=e13306]: 111 Ratings
+                - generic [ref=e13307]:
+                  - generic [ref=e13308]:
+                    - paragraph [ref=e13309]: 23:00
+                    - paragraph [ref=e13310]: Lakdikapul
+                  - generic [ref=e13311]: 11h 30m
+                  - generic [ref=e13318]:
+                    - paragraph [ref=e13319]: 28th Nov
+                    - paragraph [ref=e13320]: 10:30
+                    - paragraph [ref=e13321]: Aundh
+                - generic [ref=e13323]:
+                  - generic [ref=e13325]:
+                    - generic [ref=e13326]: ₹
+                    - generic [ref=e13327]: "1500"
+                  - generic [ref=e13329]:
+                    - paragraph [ref=e13330]:
+                      - generic [ref=e13331]: 23 window seats
+                    - paragraph [ref=e13340]: Total 37 seats left
+                    - button "SELECT SEAT" [ref=e13342] [cursor=pointer]
+              - generic [ref=e13345]:
+                - generic [ref=e13346]: Live Tracking
+                - generic [ref=e13354]:
+                  - generic [ref=e13355] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13356] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13357] [cursor=pointer]
+            - generic [ref=e13360]:
+              - generic [ref=e13361]:
+                - generic [ref=e13362]:
+                  - paragraph [ref=e13363]: Vikram Travels
+                  - paragraph [ref=e13364]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e13365]:
+                    - generic [ref=e13366]:
+                      - generic [ref=e13367]: "3.9"
+                      - text: /5
+                    - generic [ref=e13369]: 9 Ratings
+                - generic [ref=e13370]:
+                  - generic [ref=e13371]:
+                    - paragraph [ref=e13372]: 21:00
+                    - paragraph [ref=e13373]: Gachibowli
+                  - generic [ref=e13374]: 9h 30m
+                  - generic [ref=e13381]:
+                    - paragraph [ref=e13382]: 28th Nov
+                    - paragraph [ref=e13383]: 06:30
+                    - paragraph [ref=e13384]: Hadapsar
+                - generic [ref=e13386]:
+                  - generic [ref=e13388]:
+                    - generic [ref=e13389]: ₹
+                    - generic [ref=e13390]: "2209"
+                  - generic [ref=e13392]:
+                    - paragraph [ref=e13393]:
+                      - generic [ref=e13394]: 8 window seats
+                    - paragraph [ref=e13403]: Total 16 seats left
+                    - button "SELECT SEAT" [ref=e13405] [cursor=pointer]
+              - generic [ref=e13408]:
+                - generic [ref=e13409]: Live Tracking
+                - generic [ref=e13417]:
+                  - generic [ref=e13418] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13419] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13420] [cursor=pointer]
+            - generic [ref=e13423]:
+              - generic [ref=e13424]:
+                - generic [ref=e13425]:
+                  - paragraph [ref=e13426]: Prasanna - Purple Bus
+                  - paragraph [ref=e13427]: Volvo 9600 SLX Multi-Axle AC Sleeper (2+1)
+                  - paragraph [ref=e13428]:
+                    - generic [ref=e13429]:
+                      - generic [ref=e13430]: "3.6"
+                      - text: /5
+                    - generic [ref=e13432]: 4 Ratings
+                - generic [ref=e13433]:
+                  - generic [ref=e13434]:
+                    - paragraph [ref=e13435]: 20:15
+                    - paragraph [ref=e13436]: Miyapur
+                  - generic [ref=e13437]: 11h 0m
+                  - generic [ref=e13444]:
+                    - paragraph [ref=e13445]: 28th Nov
+                    - paragraph [ref=e13446]: 07:15
+                    - paragraph [ref=e13447]: Swargate
+                - generic [ref=e13449]:
+                  - generic [ref=e13451]:
+                    - generic [ref=e13452]: ₹
+                    - generic [ref=e13453]: "1530"
+                  - generic [ref=e13455]:
+                    - paragraph [ref=e13456]: Total 31 seats left
+                    - button "SELECT SEAT" [ref=e13458] [cursor=pointer]
+                - generic [ref=e13461]:
+                  - generic [ref=e13462]: People choice for
+                  - list [ref=e13464]:
+                    - listitem [ref=e13465]:
+                      - generic [ref=e13466]: • Toilet
+              - generic [ref=e13467]:
+                - generic [ref=e13468]: Live Tracking
+                - generic [ref=e13476]:
+                  - generic [ref=e13477] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13478] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13479] [cursor=pointer]
+            - generic [ref=e13482]:
+              - generic [ref=e13483]:
+                - generic [ref=e13484]:
+                  - paragraph [ref=e13485]: VRL Travels
+                  - paragraph [ref=e13486]: Volvo 9600 Multi-Axle A/C Sleeper (2+1)
+                  - paragraph [ref=e13487]:
+                    - generic [ref=e13488]:
+                      - generic [ref=e13489]: "3.8"
+                      - text: /5
+                    - generic [ref=e13491]: 32 Ratings
+                - generic [ref=e13492]:
+                  - generic [ref=e13493]:
+                    - paragraph [ref=e13494]: 21:00
+                    - paragraph [ref=e13495]: Miyapur
+                  - generic [ref=e13496]: 9h 45m
+                  - generic [ref=e13503]:
+                    - paragraph [ref=e13504]: 28th Nov
+                    - paragraph [ref=e13505]: 06:45
+                    - paragraph [ref=e13506]: Swargate
+                - generic [ref=e13508]:
+                  - generic [ref=e13510]:
+                    - generic [ref=e13511]: ₹
+                    - generic [ref=e13512]: "2800"
+                  - generic [ref=e13514]:
+                    - paragraph [ref=e13515]:
+                      - generic [ref=e13516]: 12 window seats
+                    - paragraph [ref=e13525]: Total 23 seats left
+                    - button "SELECT SEAT" [ref=e13527] [cursor=pointer]
+              - generic [ref=e13530]:
+                - generic [ref=e13531]: Live Tracking
+                - generic [ref=e13539]:
+                  - generic [ref=e13540] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13541] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13542] [cursor=pointer]
+            - generic [ref=e13545]:
+              - generic [ref=e13546]:
+                - generic [ref=e13547]:
+                  - paragraph [ref=e13548]: VRL Travels
+                  - paragraph [ref=e13549]: Volvo 9600 Multi-Axle A/C Sleeper (2+1)
+                  - paragraph [ref=e13550]:
+                    - generic [ref=e13551]:
+                      - generic [ref=e13552]: "3.6"
+                      - text: /5
+                    - generic [ref=e13554]: 190 Ratings
+                - generic [ref=e13555]:
+                  - generic [ref=e13556]:
+                    - paragraph [ref=e13557]: 22:00
+                    - paragraph [ref=e13558]: Lakdikapul
+                  - generic [ref=e13559]: 10h 15m
+                  - generic [ref=e13566]:
+                    - paragraph [ref=e13567]: 28th Nov
+                    - paragraph [ref=e13568]: 08:15
+                    - paragraph [ref=e13569]: Swargate
+                - generic [ref=e13571]:
+                  - generic [ref=e13573]:
+                    - generic [ref=e13574]: ₹
+                    - generic [ref=e13575]: "2000"
+                  - generic [ref=e13577]:
+                    - paragraph [ref=e13578]:
+                      - generic [ref=e13579]: 13 window seats
+                    - paragraph [ref=e13588]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e13590] [cursor=pointer]
+              - generic [ref=e13593]:
+                - generic [ref=e13594]: Live Tracking
+                - generic [ref=e13602]:
+                  - generic [ref=e13603] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13604] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13605] [cursor=pointer]
+            - generic [ref=e13608]:
+              - generic [ref=e13609]:
+                - generic [ref=e13610]:
+                  - paragraph [ref=e13611]: IntrCity SmartBus
+                  - paragraph [ref=e13612]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e13613]:
+                    - generic [ref=e13614]:
+                      - generic [ref=e13615]: "3.2"
+                      - text: /5
+                    - generic [ref=e13617]: 22 Ratings
+                - generic [ref=e13618]:
+                  - generic [ref=e13619]:
+                    - paragraph [ref=e13620]: 22:50
+                    - paragraph [ref=e13621]: Gachibowli
+                  - generic [ref=e13622]: 8h 50m
+                  - generic [ref=e13629]:
+                    - paragraph [ref=e13630]: 28th Nov
+                    - paragraph [ref=e13631]: 07:40
+                    - paragraph [ref=e13632]: Others
+                - generic [ref=e13634]:
+                  - generic [ref=e13636]:
+                    - generic [ref=e13637]: ₹
+                    - generic [ref=e13638]: "789"
+                  - generic [ref=e13640]:
+                    - paragraph [ref=e13641]:
+                      - generic [ref=e13642]: 23 window seats
+                    - paragraph [ref=e13651]: Total 41 seats left
+                    - button "SELECT SEAT" [ref=e13653] [cursor=pointer]
+              - generic [ref=e13656]:
+                - generic [ref=e13657]: Live Tracking
+                - generic [ref=e13665]:
+                  - generic [ref=e13666] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13667] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13668] [cursor=pointer]
+            - generic [ref=e13671]:
+              - generic [ref=e13672]:
+                - generic [ref=e13673]:
+                  - paragraph [ref=e13674]: KGN buses
+                  - paragraph [ref=e13675]: A/C Sleeper (2+1)
+                  - paragraph [ref=e13676]:
+                    - generic [ref=e13677]:
+                      - generic [ref=e13678]: "3.5"
+                      - text: /5
+                    - generic [ref=e13680]: 120 Ratings
+                - generic [ref=e13681]:
+                  - generic [ref=e13682]:
+                    - paragraph [ref=e13683]: 22:30
+                    - paragraph [ref=e13684]: Lakdikapul
+                  - generic [ref=e13685]: 12h 40m
+                  - generic [ref=e13692]:
+                    - paragraph [ref=e13693]: 28th Nov
+                    - paragraph [ref=e13694]: 11:10
+                    - paragraph [ref=e13695]: Bhosari
+                - generic [ref=e13697]:
+                  - generic [ref=e13698]:
+                    - generic [ref=e13699]:
+                      - generic [ref=e13700]: ₹
+                      - generic [ref=e13701]: "900"
+                    - paragraph [ref=e13702]: ₹1000
+                    - generic [ref=e13703]: goDeal Applied
+                  - generic [ref=e13708]:
+                    - paragraph [ref=e13709]:
+                      - generic [ref=e13710]: 14 window seats
+                    - paragraph [ref=e13719]: Total 23 seats left
+                    - button "SELECT SEAT" [ref=e13721] [cursor=pointer]
+              - generic [ref=e13724]:
+                - generic [ref=e13725]: Live Tracking
+                - generic [ref=e13733]:
+                  - generic [ref=e13734] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13735] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13736] [cursor=pointer]
+            - generic [ref=e13739]:
+              - generic [ref=e13740]:
+                - generic [ref=e13741]:
+                  - paragraph [ref=e13742]: Tranzindia Travels
+                  - paragraph [ref=e13743]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e13744]:
+                    - generic [ref=e13745]:
+                      - generic [ref=e13746]: "3.6"
+                      - text: /5
+                    - generic [ref=e13748]: 15 Ratings
+                - generic [ref=e13749]:
+                  - generic [ref=e13750]:
+                    - paragraph [ref=e13751]: 23:00
+                    - paragraph [ref=e13752]: Paradise
+                  - generic [ref=e13753]: 12h 30m
+                  - generic [ref=e13760]:
+                    - paragraph [ref=e13761]: 28th Nov
+                    - paragraph [ref=e13762]: 11:30
+                    - paragraph [ref=e13763]: Jagtap Dairy Chowk
+                - generic [ref=e13765]:
+                  - generic [ref=e13767]:
+                    - generic [ref=e13768]: ₹
+                    - generic [ref=e13769]: "1999"
+                  - generic [ref=e13771]:
+                    - paragraph [ref=e13772]:
+                      - generic [ref=e13773]: 13 window seats
+                    - paragraph [ref=e13782]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e13784] [cursor=pointer]
+              - generic [ref=e13788]:
+                - generic [ref=e13789] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e13790] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e13791] [cursor=pointer]
+            - generic [ref=e13794]:
+              - generic [ref=e13795]:
+                - generic [ref=e13796]:
+                  - paragraph [ref=e13797]: Shri Ganesh Travells (SR Siyol)
+                  - paragraph [ref=e13798]: A/C Sleeper (2+1)
+                  - paragraph [ref=e13799]:
+                    - generic [ref=e13800]:
+                      - generic [ref=e13801]: "3.5"
+                      - text: /5
+                    - generic [ref=e13803]: 8 Ratings
+                - generic [ref=e13804]:
+                  - generic [ref=e13805]:
+                    - paragraph [ref=e13806]: 22:00
+                    - paragraph [ref=e13807]: LB Nagar
+                  - generic [ref=e13808]: 11h 30m
+                  - generic [ref=e13815]:
+                    - paragraph [ref=e13816]: 28th Nov
+                    - paragraph [ref=e13817]: 09:30
+                    - paragraph [ref=e13818]: Warje
+                - generic [ref=e13820]:
+                  - generic [ref=e13822]:
+                    - generic [ref=e13823]: ₹
+                    - generic [ref=e13824]: "1800"
+                  - generic [ref=e13826]:
+                    - paragraph [ref=e13827]:
+                      - generic [ref=e13828]: 15 window seats
+                    - paragraph [ref=e13837]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e13839] [cursor=pointer]
+                - generic [ref=e13842]:
+                  - generic [ref=e13843]: People choice for
+                  - list [ref=e13845]:
+                    - listitem [ref=e13846]:
+                      - generic [ref=e13847]: • Toilet
+              - generic [ref=e13849]:
+                - generic [ref=e13850] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e13851] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e13852] [cursor=pointer]
+            - generic [ref=e13855]:
+              - generic [ref=e13856]:
+                - generic [ref=e13857]:
+                  - paragraph [ref=e13858]: ABT Express
+                  - paragraph [ref=e13859]: A/C Sleeper (2+1)
+                  - paragraph [ref=e13860]:
+                    - generic [ref=e13861]:
+                      - generic [ref=e13862]: "3.4"
+                      - text: /5
+                    - generic [ref=e13864]: 226 Ratings
+                - generic [ref=e13865]:
+                  - generic [ref=e13866]:
+                    - paragraph [ref=e13867]: 22:30
+                    - paragraph [ref=e13868]: Gachibowli
+                  - generic [ref=e13869]: 7h 50m
+                  - generic [ref=e13876]:
+                    - paragraph [ref=e13877]: 28th Nov
+                    - paragraph [ref=e13878]: 06:20
+                    - paragraph [ref=e13879]: Temburni
+                - generic [ref=e13881]:
+                  - generic [ref=e13883]:
+                    - generic [ref=e13884]: ₹
+                    - generic [ref=e13885]: "1399"
+                  - generic [ref=e13887]:
+                    - paragraph [ref=e13888]:
+                      - generic [ref=e13889]: 12 window seats
+                    - paragraph [ref=e13898]: Total 22 seats left
+                    - button "SELECT SEAT" [ref=e13900] [cursor=pointer]
+              - generic [ref=e13903]:
+                - generic [ref=e13904]: Live Tracking
+                - generic [ref=e13912]:
+                  - generic [ref=e13913] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13914] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13915] [cursor=pointer]
+            - generic [ref=e13918]:
+              - generic [ref=e13919]:
+                - generic [ref=e13920]:
+                  - paragraph [ref=e13921]: Dolphin Travel House
+                  - paragraph [ref=e13922]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e13923]:
+                    - generic [ref=e13924]:
+                      - generic [ref=e13925]: "3.4"
+                      - text: /5
+                    - generic [ref=e13927]: 81 Ratings
+                - generic [ref=e13928]:
+                  - generic [ref=e13929]:
+                    - paragraph [ref=e13930]: 18:00
+                    - paragraph [ref=e13931]: Nampally
+                  - generic [ref=e13932]: 12h 0m
+                  - generic [ref=e13939]:
+                    - paragraph [ref=e13940]: 28th Nov
+                    - paragraph [ref=e13941]: 06:00
+                    - paragraph [ref=e13942]: Hadapsar
+                - generic [ref=e13944]:
+                  - generic [ref=e13946]:
+                    - generic [ref=e13947]: ₹
+                    - generic [ref=e13948]: "1231"
+                  - generic [ref=e13950]:
+                    - paragraph [ref=e13951]:
+                      - generic [ref=e13952]: 10 window seats
+                    - paragraph [ref=e13961]: Total 20 seats left
+                    - button "SELECT SEAT" [ref=e13963] [cursor=pointer]
+              - generic [ref=e13966]:
+                - generic [ref=e13967]: Live Tracking
+                - generic [ref=e13975]:
+                  - generic [ref=e13976] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e13977] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e13978] [cursor=pointer]
+            - generic [ref=e13981]:
+              - generic [ref=e13982]:
+                - generic [ref=e13983]:
+                  - paragraph [ref=e13984]: Dolphin Travel House
+                  - paragraph [ref=e13985]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e13986]:
+                    - generic [ref=e13987]:
+                      - generic [ref=e13988]: "3.3"
+                      - text: /5
+                    - generic [ref=e13990]: 96 Ratings
+                - generic [ref=e13991]:
+                  - generic [ref=e13992]:
+                    - paragraph [ref=e13993]: 21:00
+                    - paragraph [ref=e13994]: Nampally
+                  - generic [ref=e13995]: 12h 5m
+                  - generic [ref=e14002]:
+                    - paragraph [ref=e14003]: 28th Nov
+                    - paragraph [ref=e14004]: 09:05
+                    - paragraph [ref=e14005]: Wakad
+                - generic [ref=e14007]:
+                  - generic [ref=e14009]:
+                    - generic [ref=e14010]: ₹
+                    - generic [ref=e14011]: "1341"
+                  - generic [ref=e14013]:
+                    - paragraph [ref=e14014]:
+                      - generic [ref=e14015]: 13 window seats
+                    - paragraph [ref=e14024]: Total 25 seats left
+                    - button "SELECT SEAT" [ref=e14026] [cursor=pointer]
+              - generic [ref=e14029]:
+                - generic [ref=e14030]: Live Tracking
+                - generic [ref=e14038]:
+                  - generic [ref=e14039] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14040] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14041] [cursor=pointer]
+            - generic [ref=e14044]:
+              - generic [ref=e14045]:
+                - generic [ref=e14046]:
+                  - paragraph [ref=e14047]: VRL Travels
+                  - paragraph [ref=e14048]: A/C Sleeper
+                  - paragraph [ref=e14049]:
+                    - generic [ref=e14050]:
+                      - generic [ref=e14051]: "3.5"
+                      - text: /5
+                    - generic [ref=e14053]: 64 Ratings
+                - generic [ref=e14054]:
+                  - generic [ref=e14055]:
+                    - paragraph [ref=e14056]: 19:30
+                    - paragraph [ref=e14057]: Lakdikapul
+                  - generic [ref=e14058]: 12h 0m
+                  - generic [ref=e14065]:
+                    - paragraph [ref=e14066]: 28th Nov
+                    - paragraph [ref=e14067]: 07:30
+                    - paragraph [ref=e14068]: Wadgaon Bridge
+                - generic [ref=e14070]:
+                  - generic [ref=e14072]:
+                    - generic [ref=e14073]: ₹
+                    - generic [ref=e14074]: "1400"
+                  - generic [ref=e14076]:
+                    - paragraph [ref=e14077]:
+                      - generic [ref=e14078]: 7 window seats
+                    - paragraph [ref=e14087]: Total 15 seats left
+                    - button "SELECT SEAT" [ref=e14089] [cursor=pointer]
+              - generic [ref=e14093]:
+                - generic [ref=e14094] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14095] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14096] [cursor=pointer]
+            - generic [ref=e14099]:
+              - generic [ref=e14100]:
+                - generic [ref=e14101]:
+                  - paragraph [ref=e14102]: JAGUAR TRAVELS
+                  - paragraph [ref=e14103]: A/C Sleeper (2+1)
+                  - paragraph [ref=e14104]:
+                    - generic [ref=e14105]:
+                      - generic [ref=e14106]: "3.1"
+                      - text: /5
+                    - generic [ref=e14108]: 211 Ratings
+                - generic [ref=e14109]:
+                  - generic [ref=e14110]:
+                    - paragraph [ref=e14111]: 20:15
+                    - paragraph [ref=e14112]: SR Nagar
+                  - generic [ref=e14113]: 10h 15m
+                  - generic [ref=e14120]:
+                    - paragraph [ref=e14121]: 28th Nov
+                    - paragraph [ref=e14122]: 06:30
+                    - paragraph [ref=e14123]: Yavat
+                - generic [ref=e14125]:
+                  - generic [ref=e14127]:
+                    - generic [ref=e14128]: ₹
+                    - generic [ref=e14129]: "1500"
+                  - generic [ref=e14131]:
+                    - paragraph [ref=e14132]:
+                      - generic [ref=e14133]: 19 window seats
+                    - paragraph [ref=e14142]: Total 29 seats left
+                    - button "SELECT SEAT" [ref=e14144] [cursor=pointer]
+              - generic [ref=e14147]:
+                - generic [ref=e14148]: Live Tracking
+                - generic [ref=e14156]:
+                  - generic [ref=e14157] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14158] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14159] [cursor=pointer]
+            - generic [ref=e14162]:
+              - generic [ref=e14163]:
+                - generic [ref=e14164]:
+                  - paragraph [ref=e14165]: Tranzindia Travels
+                  - paragraph [ref=e14166]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e14167]:
+                    - generic [ref=e14168]:
+                      - generic [ref=e14169]: "3.1"
+                      - text: /5
+                - generic [ref=e14170]:
+                  - generic [ref=e14171]:
+                    - paragraph [ref=e14172]: 21:00
+                    - paragraph [ref=e14173]: Dilsukhnagar
+                  - generic [ref=e14174]: 13h 30m
+                  - generic [ref=e14181]:
+                    - paragraph [ref=e14182]: 28th Nov
+                    - paragraph [ref=e14183]: 10:30
+                    - paragraph [ref=e14184]: Jagtap Dairy Chowk
+                - generic [ref=e14186]:
+                  - generic [ref=e14188]:
+                    - generic [ref=e14189]: ₹
+                    - generic [ref=e14190]: "1999"
+                  - generic [ref=e14192]:
+                    - paragraph [ref=e14193]:
+                      - generic [ref=e14194]: 15 window seats
+                    - paragraph [ref=e14203]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e14205] [cursor=pointer]
+              - generic [ref=e14209]:
+                - generic [ref=e14210] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14211] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14212] [cursor=pointer]
+            - generic [ref=e14215]:
+              - generic [ref=e14216]:
+                - generic [ref=e14217]:
+                  - paragraph [ref=e14218]: GUJARAT TRAVELS
+                  - paragraph [ref=e14219]: A/C Sleeper (2+1)
+                  - paragraph [ref=e14220]:
+                    - generic [ref=e14221]:
+                      - generic [ref=e14222]: "2.9"
+                      - text: /5
+                    - generic [ref=e14224]: 77 Ratings
+                - generic [ref=e14225]:
+                  - generic [ref=e14226]:
+                    - paragraph [ref=e14227]: 18:40
+                    - paragraph [ref=e14228]: Nizampet
+                  - generic [ref=e14229]: 11h 25m
+                  - generic [ref=e14236]:
+                    - paragraph [ref=e14237]: 28th Nov
+                    - paragraph [ref=e14238]: 06:05
+                    - paragraph [ref=e14239]: Padmavati Parking
+                - generic [ref=e14241]:
+                  - generic [ref=e14242]:
+                    - generic [ref=e14243]:
+                      - generic [ref=e14244]: ₹
+                      - generic [ref=e14245]: "2168"
+                    - paragraph [ref=e14246]: ₹2551
+                    - generic [ref=e14247]: goDeal Applied
+                  - generic [ref=e14252]:
+                    - paragraph [ref=e14253]:
+                      - generic [ref=e14254]: 21 window seats
+                    - paragraph [ref=e14263]: Total 35 seats left
+                    - button "SELECT SEAT" [ref=e14265] [cursor=pointer]
+              - generic [ref=e14268]:
+                - generic [ref=e14269]: Live Tracking
+                - generic [ref=e14277]:
+                  - generic [ref=e14278] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14279] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14280] [cursor=pointer]
+            - generic [ref=e14283]:
+              - generic [ref=e14284]:
+                - generic [ref=e14285]:
+                  - paragraph [ref=e14286]: Sangita Travels
+                  - paragraph [ref=e14287]: AC Sleeper (2+1)
+                  - paragraph [ref=e14288]:
+                    - generic [ref=e14289]:
+                      - generic [ref=e14290]: "2.8"
+                      - text: /5
+                    - generic [ref=e14292]: 58 Ratings
+                - generic [ref=e14293]:
+                  - generic [ref=e14294]:
+                    - paragraph [ref=e14295]: 20:45
+                    - paragraph [ref=e14296]: Bahadurpura
+                  - generic [ref=e14297]: 12h 35m
+                  - generic [ref=e14304]:
+                    - paragraph [ref=e14305]: 28th Nov
+                    - paragraph [ref=e14306]: 09:20
+                    - paragraph [ref=e14307]: Aundh
+                - generic [ref=e14309]:
+                  - generic [ref=e14311]:
+                    - generic [ref=e14312]: ₹
+                    - generic [ref=e14313]: "1699"
+                  - generic [ref=e14315]:
+                    - paragraph [ref=e14316]:
+                      - generic [ref=e14317]: 15 window seats
+                    - paragraph [ref=e14326]: Total 25 seats left
+                    - button "SELECT SEAT" [ref=e14328] [cursor=pointer]
+              - generic [ref=e14332]:
+                - generic [ref=e14333] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14334] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14335] [cursor=pointer]
+            - generic [ref=e14338]:
+              - generic [ref=e14339]:
+                - generic [ref=e14340]:
+                  - paragraph [ref=e14341]: Easy Bus Tours and Travels
+                  - paragraph [ref=e14342]: Bharat Benz A/C Sleeper (2+1)
+                  - paragraph [ref=e14343]:
+                    - generic [ref=e14344]:
+                      - generic [ref=e14345]: "2.6"
+                      - text: /5
+                    - generic [ref=e14347]: 4 Ratings
+                - generic [ref=e14348]:
+                  - generic [ref=e14349]:
+                    - paragraph [ref=e14350]: 22:35
+                    - paragraph [ref=e14351]: Punjagutta
+                  - generic [ref=e14352]: 9h 35m
+                  - generic [ref=e14359]:
+                    - paragraph [ref=e14360]: 28th Nov
+                    - paragraph [ref=e14361]: 08:10
+                    - paragraph [ref=e14362]: Yavat
+                - generic [ref=e14364]:
+                  - generic [ref=e14366]:
+                    - generic [ref=e14367]: ₹
+                    - generic [ref=e14368]: "1449"
+                  - generic [ref=e14370]:
+                    - paragraph [ref=e14371]:
+                      - generic [ref=e14372]: 15 window seats
+                    - paragraph [ref=e14381]: Total 27 seats left
+                    - button "SELECT SEAT" [ref=e14383] [cursor=pointer]
+              - generic [ref=e14386]:
+                - generic [ref=e14387]: Live Tracking
+                - generic [ref=e14395]:
+                  - generic [ref=e14396] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14397] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14398] [cursor=pointer]
+            - generic [ref=e14401]:
+              - generic [ref=e14402]:
+                - generic [ref=e14403]:
+                  - paragraph [ref=e14404]: Morning Star Travels
+                  - paragraph [ref=e14405]: A/C Sleeper (2+1)
+                  - paragraph [ref=e14406]:
+                    - generic [ref=e14407]:
+                      - generic [ref=e14408]: "2.7"
+                      - text: /5
+                    - generic [ref=e14410]: 161 Ratings
+                - generic [ref=e14411]:
+                  - generic [ref=e14412]:
+                    - paragraph [ref=e14413]: 22:00
+                    - paragraph [ref=e14414]: Vanasthalipuram
+                  - generic [ref=e14415]: 11h 10m
+                  - generic [ref=e14422]:
+                    - paragraph [ref=e14423]: 28th Nov
+                    - paragraph [ref=e14424]: 09:10
+                    - paragraph [ref=e14425]: Hadapsar
+                - generic [ref=e14427]:
+                  - generic [ref=e14429]:
+                    - generic [ref=e14430]: ₹
+                    - generic [ref=e14431]: "1609"
+                  - generic [ref=e14433]:
+                    - paragraph [ref=e14434]:
+                      - generic [ref=e14435]: 8 window seats
+                    - paragraph [ref=e14444]: Total 17 seats left
+                    - button "SELECT SEAT" [ref=e14446] [cursor=pointer]
+              - generic [ref=e14449]:
+                - generic [ref=e14450]: Live Tracking
+                - generic [ref=e14458]:
+                  - generic [ref=e14459] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14460] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14461] [cursor=pointer]
+            - generic [ref=e14464]:
+              - generic [ref=e14465]:
+                - generic [ref=e14466]:
+                  - paragraph [ref=e14467]: Easy Bus Tours and Travels
+                  - paragraph [ref=e14468]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e14469]:
+                    - generic [ref=e14470]:
+                      - generic [ref=e14471]: "2.6"
+                      - text: /5
+                - generic [ref=e14472]:
+                  - generic [ref=e14473]:
+                    - paragraph [ref=e14474]: 18:00
+                    - paragraph [ref=e14475]: Afzalgunj
+                  - generic [ref=e14476]: 13h 0m
+                  - generic [ref=e14483]:
+                    - paragraph [ref=e14484]: 28th Nov
+                    - paragraph [ref=e14485]: 07:00
+                    - paragraph [ref=e14486]: Hadapsar
+                - generic [ref=e14488]:
+                  - generic [ref=e14490]:
+                    - generic [ref=e14491]: ₹
+                    - generic [ref=e14492]: "1449"
+                  - generic [ref=e14494]:
+                    - paragraph [ref=e14495]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e14497] [cursor=pointer]
+              - generic [ref=e14500]:
+                - generic [ref=e14501]: Live Tracking
+                - generic [ref=e14509]:
+                  - generic [ref=e14510] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14511] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14512] [cursor=pointer]
+            - generic [ref=e14515]:
+              - generic [ref=e14516]:
+                - generic [ref=e14517]:
+                  - paragraph [ref=e14518]: VARAHI TRAVELS
+                  - paragraph [ref=e14519]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e14520]:
+                    - generic [ref=e14521]:
+                      - generic [ref=e14522]: "2.3"
+                      - text: /5
+                - generic [ref=e14523]:
+                  - generic [ref=e14524]:
+                    - paragraph [ref=e14525]: 21:00
+                    - paragraph [ref=e14526]: mutangi
+                  - generic [ref=e14527]: 10h 0m
+                  - generic [ref=e14534]:
+                    - paragraph [ref=e14535]: 28th Nov
+                    - paragraph [ref=e14536]: 07:00
+                    - paragraph [ref=e14537]: Railway Station
+                - generic [ref=e14539]:
+                  - generic [ref=e14541]:
+                    - generic [ref=e14542]: ₹
+                    - generic [ref=e14543]: "1890"
+                  - generic [ref=e14545]:
+                    - paragraph [ref=e14546]:
+                      - generic [ref=e14547]: 28 window seats
+                    - paragraph [ref=e14556]: Total 48 seats left
+                    - button "SELECT SEAT" [ref=e14558] [cursor=pointer]
+              - generic [ref=e14562]:
+                - generic [ref=e14563] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14564] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14565] [cursor=pointer]
+            - generic [ref=e14568]:
+              - generic [ref=e14569]:
+                - generic [ref=e14570]:
+                  - paragraph [ref=e14571]: Dhanunjaya Travels
+                  - paragraph [ref=e14572]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e14573]:
+                    - generic [ref=e14574]:
+                      - generic [ref=e14575]: "2.6"
+                      - text: /5
+                - generic [ref=e14576]:
+                  - generic [ref=e14577]:
+                    - paragraph [ref=e14578]: 21:30
+                    - paragraph [ref=e14579]: Nampally
+                  - generic [ref=e14580]: 10h 0m
+                  - generic [ref=e14587]:
+                    - paragraph [ref=e14588]: 28th Nov
+                    - paragraph [ref=e14589]: 07:30
+                    - paragraph [ref=e14590]: Wakad
+                - generic [ref=e14592]:
+                  - generic [ref=e14594]:
+                    - generic [ref=e14595]: ₹
+                    - generic [ref=e14596]: "3000"
+                  - generic [ref=e14598]:
+                    - paragraph [ref=e14599]:
+                      - generic [ref=e14600]: 14 window seats
+                    - paragraph [ref=e14609]: Total 24 seats left
+                    - button "SELECT SEAT" [ref=e14611] [cursor=pointer]
+              - generic [ref=e14615]:
+                - generic [ref=e14616] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14617] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14618] [cursor=pointer]
+            - generic [ref=e14621]:
+              - generic [ref=e14622]:
+                - generic [ref=e14623]:
+                  - paragraph [ref=e14624]: Dhanunjaya Travels
+                  - paragraph [ref=e14625]: VE A/C Sleeper (2+1)
+                  - paragraph [ref=e14626]:
+                    - generic [ref=e14627]:
+                      - generic [ref=e14628]: "2.6"
+                      - text: /5
+                - generic [ref=e14629]:
+                  - generic [ref=e14630]:
+                    - paragraph [ref=e14631]: 21:30
+                    - paragraph [ref=e14632]: Paradise
+                  - generic [ref=e14633]: 11h 25m
+                  - generic [ref=e14640]:
+                    - paragraph [ref=e14641]: 28th Nov
+                    - paragraph [ref=e14642]: 08:55
+                    - paragraph [ref=e14643]: Wakad
+                - generic [ref=e14645]:
+                  - generic [ref=e14647]:
+                    - generic [ref=e14648]: ₹
+                    - generic [ref=e14649]: "1500"
+                  - generic [ref=e14651]:
+                    - generic [ref=e14652]:
+                      - img "icon-filling-fast" [ref=e14653]
+                      - generic [ref=e14654]: Filling Fast
+                    - paragraph [ref=e14655]:
+                      - generic [ref=e14656]: 4 window seats
+                    - paragraph [ref=e14665]: Total 12 seats left
+                    - button "SELECT SEAT" [ref=e14667] [cursor=pointer]
+              - generic [ref=e14670]:
+                - generic [ref=e14671]: Live Tracking
+                - generic [ref=e14679]:
+                  - generic [ref=e14680] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14681] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14682] [cursor=pointer]
+            - generic [ref=e14685]:
+              - generic [ref=e14686]:
+                - generic [ref=e14687]:
+                  - paragraph [ref=e14688]: S B Travels
+                  - paragraph [ref=e14689]: A/C Sleeper (2+1)
+                  - paragraph [ref=e14690]:
+                    - generic [ref=e14691]:
+                      - generic [ref=e14692]: "2.4"
+                      - text: /5
+                    - generic [ref=e14694]: 41 Ratings
+                - generic [ref=e14695]:
+                  - generic [ref=e14696]:
+                    - paragraph [ref=e14697]: 20:00
+                    - paragraph [ref=e14698]: Punjagutta
+                  - generic [ref=e14699]: 12h 40m
+                  - generic [ref=e14706]:
+                    - paragraph [ref=e14707]: 28th Nov
+                    - paragraph [ref=e14708]: 08:40
+                    - paragraph [ref=e14709]: Bhosari
+                - generic [ref=e14711]:
+                  - generic [ref=e14713]:
+                    - generic [ref=e14714]: ₹
+                    - generic [ref=e14715]: "2500"
+                  - generic [ref=e14717]:
+                    - paragraph [ref=e14718]:
+                      - generic [ref=e14719]: 16 window seats
+                    - paragraph [ref=e14728]: Total 25 seats left
+                    - button "SELECT SEAT" [ref=e14730] [cursor=pointer]
+              - generic [ref=e14734]:
+                - generic [ref=e14735] [cursor=pointer]: Boarding & Dropping Points
+                - generic [ref=e14736] [cursor=pointer]: Amenities, Policies & Bus Details
+                - generic [ref=e14737] [cursor=pointer]
+            - generic [ref=e14740]:
+              - generic [ref=e14741]:
+                - generic [ref=e14742]:
+                  - paragraph [ref=e14743]: GMC Travels
+                  - paragraph [ref=e14744]: A/C Seater / Sleeper (2+1)
+                  - paragraph [ref=e14745]:
+                    - generic [ref=e14746]:
+                      - generic [ref=e14747]: "1.6"
+                      - text: /5
+                    - generic [ref=e14749]: 11 Ratings
+                - generic [ref=e14750]:
+                  - generic [ref=e14751]:
+                    - paragraph [ref=e14752]: 19:30
+                    - paragraph [ref=e14753]: Kukatpally
+                  - generic [ref=e14754]: 9h 30m
+                  - generic [ref=e14761]:
+                    - paragraph [ref=e14762]: 28th Nov
+                    - paragraph [ref=e14763]: 05:00
+                    - paragraph [ref=e14764]: Yavat
+                - generic [ref=e14766]:
+                  - generic [ref=e14768]:
+                    - generic [ref=e14769]: ₹
+                    - generic [ref=e14770]: "2349"
+                  - generic [ref=e14772]:
+                    - paragraph [ref=e14773]:
+                      - generic [ref=e14774]: 21 window seats
+                    - paragraph [ref=e14783]: Total 37 seats left
+                    - button "SELECT SEAT" [ref=e14785] [cursor=pointer]
+              - generic [ref=e14788]:
+                - generic [ref=e14789]: Live Tracking
+                - generic [ref=e14797]:
+                  - generic [ref=e14798] [cursor=pointer]: Boarding & Dropping Points
+                  - generic [ref=e14799] [cursor=pointer]: Amenities, Policies & Bus Details
+                  - generic [ref=e14800] [cursor=pointer]
+    - generic [ref=e594]:
+      - generic:
+        - generic [ref=e595]:
+          - generic [ref=e596]:
+            - paragraph [ref=e597]: Follow Us
+            - generic [ref=e598]:
+              - link "" [ref=e599] [cursor=pointer]:
+                - /url: http://www.facebook.com/goibibo
+              - link "" [ref=e601] [cursor=pointer]:
+                - /url: http://twitter.com/goibibo
+              - link "" [ref=e603] [cursor=pointer]:
+                - /url: http://www.youtube.com/user/goibibo
+              - link "Google Plus" [ref=e605] [cursor=pointer]:
+                - /url: https://plus.google.com/+goibibo/
+          - generic [ref=e606]:
+            - paragraph [ref=e607]: Book Tickets faster. Download our mobile Apps
+            - generic [ref=e608]:
+              - link [ref=e609] [cursor=pointer]:
+                - /url: http://app.appsflyer.com/com.goibibo?pid=mobile_site&c=m_header
+              - link [ref=e610] [cursor=pointer]:
+                - /url: https://itunes.apple.com/in/app/goibibo-flight-bus-hotel-booking/id631927169?mt=8
+              - link [ref=e611] [cursor=pointer]:
+                - /url: http://www.windowsphone.com/en-in/store/app/goibibo/6f16a6ec-3b7e-4782-9f74-57f75a4cc1a3
+        - generic [ref=e621]:
+          - link [ref=e622] [cursor=pointer]:
+            - /url: http://www.goibibo.com/
+          - link [ref=e623] [cursor=pointer]:
+            - /url: http://www.redbus.in/bus-tickets/
+  - status [ref=e624]: Pune has been selected.

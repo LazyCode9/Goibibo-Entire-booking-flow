@@ -1,0 +1,58 @@
+[     615ms] [WARNING] The key "target-densitydpi" is not supported. @ https://www.goibibo.com/bus/:9
+[     987ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.goibibo.com/manifest.json:1
+[     997ms] [ERROR] Manifest fetch from https://www.goibibo.com/manifest.json failed, code 403 @ https://www.goibibo.com/bus/:1
+[    1815ms] [LOG] __CLIENT__ true @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1815ms] [LOG] __DEV__ false @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1867ms] [LOG] AnalyticsSdk initialized @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1874ms] [LOG] @XDM enriching payload with keys 1 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1874ms] [LOG] @XDM enriching payload with keys {} {valid_exp_list: Array(0), honoured_exp_list: Array(0), variant_keys: Object} {lob: bus, lob_category: bus, navigation: forward, sub_lob: bus, page_name: landing} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1875ms] [LOG] @XDM enriching payload with keys 2 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1876ms] [LOG] @XDM Valibot Validation passed: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1876ms] [LOG] @XDM validation passed 3: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1920ms] Uncaught TypeError: window.pageSeen is not a function
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290159)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290175)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290203)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:2290207)
+[    1949ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1950ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1951ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1951ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1955ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.woff2?gi96q0:1
+[    1974ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1976ms] [LOG] userInfo is not found in sessionStorage @ https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2
+[    1984ms] Unexpected identifier 'Object'
+[    2139ms] [LOG] false @ https://jsak.goibibo.com/adTech_v1.0/adScript/build/version-gi.min.js:1
+[    2244ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.ttf?gi96q0:1
+[    2516ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://goibibo.ibcdn.com/styleguide/css/fonts/go_font_v38.woff?gi96q0:1
+[    2532ms] [ERROR] Access to XMLHttpRequest at 'https://adorch.goibibo.com/ext/get/script/config' from origin 'https://www.goibibo.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.goibibo.com/bus/:1
+[    2533ms] [LOG] Error status  0 @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[    2533ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://adorch.goibibo.com/ext/get/script/config:1
+[    2619ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://userservice.goibibo.com/ext/web/desktop/user/details:1
+[    2690ms] Uncaught (in promise) Error: User Details API failed
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:839702)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:192725)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:189484)
+    at <anonymous> (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:191434)
+    at wr (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:480700)
+    at i (https://goibibo.ibcdn.com/s3/SuperBus/static/js/bus-dweb.5fec5dc6.js:2:480903)
+[    4696ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api2.branch.io/v1/open:1
+[    4697ms] [LOG] Error in API: URL - https://api2.branch.io/v1/open, Status - 400, Response - {"error":{"code":400,"message":"Invalid or missing app id, Branch key, or secret"}} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[    8335ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://www.goibibo.com/manifest.json:1
+[    8335ms] [ERROR] Manifest fetch from https://www.goibibo.com/manifest.json failed, code 403 @ https://www.goibibo.com/bus/:1
+[   93549ms] TypeError: Cannot read properties of undefined (reading 'hrental_id')
+    at <anonymous>:1:84
+    at https://www.googletagmanager.com/gtm.js?id=GTM-KT7GT2:1117:429
+    at https://www.googletagmanager.com/gtm.js?id=GTM-KT7GT2:1118:132
+    at https://www.googletagmanager.com/gtm.js?id=GTM-KT7GT2:1117:454
+    at HTMLScriptElement.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-KT7GT2:1118:132)
+[   93879ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://bugs.goibibo.com/api/182/store/?sentry_version=7&sentry_client=raven-js%2F3.19.1&sentry_key=24349751b6b042e08f366794c8eae235:1
+[   95798ms] [LOG] @XDM enriching payload with keys 1 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95799ms] [LOG] @XDM enriching payload with keys {search_results_count_e2: 103, red_deal_type_c32: ::::::::GO_DEAL:} {valid_exp_list: Array(0), honoured_exp_list: Array(0), variant_keys: Object} {lob: bus, lob_category: bus, navigation: forward, sub_lob: bus, page_name: listing} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95799ms] [LOG] @XDM enriching payload with keys 2 {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95799ms] [LOG] @XDM Valibot Validation passed: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95800ms] [LOG] @XDM validation passed 3: {event_detail: Object, search_context: Object, page_context: Object, event_tracking_context: Object, adobe_analytics: Object} @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95927ms] [LOG] userInfo is not found in sessionStorage @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95927ms] [LOG] userInfo is not found in sessionStorage @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95929ms] [LOG] userInfo is not found in sessionStorage @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2
+[   95929ms] [LOG] userInfo is not found in sessionStorage @ https://cdn.ravenjs.com/3.19.1/raven.min.js:2

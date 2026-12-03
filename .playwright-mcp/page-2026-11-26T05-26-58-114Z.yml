@@ -1,0 +1,593 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: /
+        - list [ref=e9]:
+          - listitem [ref=e10] [cursor=pointer]:
+            - link "Flights" [ref=e11]:
+              - /url: /flights/
+          - listitem [ref=e15] [cursor=pointer]:
+            - link "Hotels" [ref=e16]:
+              - /url: /hotels/
+          - listitem [ref=e20] [cursor=pointer]:
+            - link "Trains" [ref=e21]:
+              - /url: /trains/
+          - listitem [ref=e25] [cursor=pointer]:
+            - link "Cabs" [ref=e26]:
+              - /url: /cars/
+          - listitem [ref=e30] [cursor=pointer]:
+            - link "Bus" [ref=e31]:
+              - /url: /bus/
+          - listitem [ref=e35] [cursor=pointer]:
+            - link "Holidays" [ref=e36]:
+              - /url: /giholidays/
+          - listitem [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: More
+        - generic [ref=e44]:
+          - link [ref=e45] [cursor=pointer]:
+            - /url: /travelhistory
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: Manage Booking
+              - paragraph [ref=e50]: My Trips
+          - generic [ref=e51]:
+            - generic [ref=e52] [cursor=pointer]
+            - list [ref=e54] [cursor=pointer]:
+              - listitem [ref=e55]: Manage Your Trips
+              - listitem [ref=e56]: Login / Signup
+              - listitem [ref=e57]: Exclusive Offers
+              - listitem [ref=e58]: Earn goCash
+              - listitem [ref=e59]: Manage Your Trips
+              - listitem [ref=e60]: Login / Signup
+            - generic [ref=e61] [cursor=pointer]
+          - generic [ref=e62]:
+            - button [ref=e63] [cursor=pointer]:
+              - paragraph [ref=e64]: LOGIN/SIGNUP
+            - generic [ref=e65]:
+              - img "Offer" [ref=e67]
+              - generic [ref=e68]:
+                - generic [ref=e69]: FLAT 10% OFF*
+                - generic [ref=e70]: on your first Bus booking
+    - generic [ref=e74]:
+      - heading "Bus Ticket Booking" [level=1] [ref=e75]
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]:
+              - generic [ref=e80]: FROM
+              - textbox "Enter Source" [active] [ref=e81]
+            - generic:
+              - list:
+                - listbox "downshift-1-label"
+          - generic [ref=e82] [cursor=pointer]
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: TO
+              - textbox "Enter Destination" [ref=e88]
+            - generic:
+              - list:
+                - listbox "downshift-2-label"
+          - generic [ref=e89]:
+            - generic [ref=e90]: Travel Date
+            - generic [ref=e91]:
+              - textbox "Pick a date" [ref=e92]: Nov 26, 2026
+              - generic [ref=e93]:
+                - generic [ref=e94] [cursor=pointer]: Today, Thu 26 Nov
+                - generic [ref=e95] [cursor=pointer]: Tomorrow
+          - button "Search Bus" [ref=e97] [cursor=pointer]
+        - generic [ref=e98]:
+          - generic [ref=e103]:
+            - paragraph [ref=e104]: Travel with a Primo bus
+            - paragraph [ref=e105]: Highly rated buses with world class services- Always On-Time, Highest standards of Safety & Comfort
+          - generic [ref=e106] [cursor=pointer]:
+            - list [ref=e107]:
+              - listitem [ref=e108]:
+                - generic [ref=e109]:
+                  - paragraph [ref=e110]: "FLAT 10% OFF on first bus booking with code: WELCOME"
+                  - generic [ref=e111]: "Valid till: Limited Period Offer"
+              - listitem [ref=e112]:
+                - generic [ref=e113]:
+                  - paragraph [ref=e114]: Grab 10% OFF on RTC Buses
+                  - generic [ref=e115]: "Valid till: Limited Period Offer"
+            - button [ref=e116]
+      - generic [ref=e119]:
+        - heading "Government Buses" [level=2] [ref=e120]
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - generic [ref=e126] [cursor=pointer]:
+              - paragraph [ref=e130]:
+                - paragraph [ref=e131]: APSRTC
+              - paragraph [ref=e132]: Andhra Pradesh State Road Transport Corporation
+            - generic [ref=e134] [cursor=pointer]:
+              - paragraph [ref=e138]:
+                - paragraph [ref=e139]: HRTC
+              - paragraph [ref=e140]: Himachal Road Transport Corporation
+            - generic [ref=e142] [cursor=pointer]:
+              - paragraph [ref=e146]:
+                - paragraph [ref=e147]: KTC
+              - paragraph [ref=e148]: Kadamba Transport Corporation
+            - generic [ref=e150] [cursor=pointer]:
+              - paragraph [ref=e154]:
+                - paragraph [ref=e155]: SBSTC
+              - paragraph [ref=e156]: South Bengal State Transport Corporation
+            - generic [ref=e158] [cursor=pointer]:
+              - paragraph [ref=e162]:
+                - paragraph [ref=e163]: TSRTC
+              - paragraph [ref=e164]: Telangana State Road Transport Corporation
+            - generic [ref=e166] [cursor=pointer]:
+              - paragraph [ref=e170]:
+                - paragraph [ref=e171]: UPSRTC
+              - paragraph [ref=e172]: Uttar Pradesh State Road Transport Corporation
+            - generic [ref=e174] [cursor=pointer]:
+              - paragraph [ref=e178]:
+                - paragraph [ref=e179]: WBTC
+              - paragraph [ref=e180]: West Bengal Transport Corporation
+            - generic [ref=e182] [cursor=pointer]:
+              - paragraph [ref=e186]:
+                - paragraph [ref=e187]: NBSTC
+              - paragraph [ref=e188]: North Bengal State Transport Corporation
+            - generic [ref=e190] [cursor=pointer]:
+              - paragraph [ref=e194]:
+                - paragraph [ref=e195]: KSRTC (Kerala)
+              - paragraph [ref=e196]: Kerala State Road Transport Corporation
+            - generic [ref=e198] [cursor=pointer]:
+              - paragraph [ref=e202]:
+                - paragraph [ref=e203]: CTU
+              - paragraph [ref=e204]: Chandigarh Transport Undertaking
+            - generic [ref=e206] [cursor=pointer]:
+              - paragraph [ref=e210]:
+                - paragraph [ref=e211]: ASTC
+              - paragraph [ref=e212]: Assam State Transport Corporation
+            - generic [ref=e214] [cursor=pointer]:
+              - paragraph [ref=e218]:
+                - paragraph [ref=e219]: PEPSU
+              - paragraph [ref=e220]: Patiala and East Punjab States Union
+            - generic [ref=e222] [cursor=pointer]:
+              - paragraph [ref=e226]:
+                - paragraph [ref=e227]: JKRTC
+              - paragraph [ref=e228]: Jammu and Kashmir State Road Transport Corporation
+          - button [ref=e229] [cursor=pointer]
+      - generic [ref=e232]:
+        - paragraph [ref=e233]:
+          - heading "Popular Bus Routes" [level=3] [ref=e234]
+        - list [ref=e237]:
+          - listitem [ref=e238]:
+            - generic [ref=e245]:
+              - paragraph [ref=e246]:
+                - paragraph [ref=e247]: Delhi Buses
+              - paragraph [ref=e248]:
+                - paragraph [ref=e249]:
+                  - text: "To:"
+                  - link "Manali" [ref=e250] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/delhi-to-manali-bus-tickets/
+                  - text: ","
+                  - link "Chandigarh" [ref=e251] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/delhi-to-chandigarh-bus-tickets/
+                  - text: ","
+                  - link "Jaipur" [ref=e252] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/delhi-to-jaipur-bus-tickets/
+                  - text: ","
+                  - link "Dehradun" [ref=e253] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/delhi-to-dehradun-bus-tickets/
+          - listitem [ref=e254]:
+            - generic [ref=e261]:
+              - paragraph [ref=e262]:
+                - paragraph [ref=e263]: Mumbai Buses
+              - paragraph [ref=e264]:
+                - paragraph [ref=e265]:
+                  - text: "To:"
+                  - link "Goa" [ref=e266] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/mumbai-to-goa-bus-tickets/
+                  - text: ","
+                  - link "Pune" [ref=e267] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/mumbai-to-pune-bus-tickets/
+                  - text: ","
+                  - link "Bangalore" [ref=e268] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/mumbai-to-bangalore-bus-tickets/
+                  - text: ","
+                  - link "Shirdi" [ref=e269] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/mumbai-to-shirdi-bus-tickets/
+          - listitem [ref=e270]:
+            - generic [ref=e277]:
+              - paragraph [ref=e278]:
+                - paragraph [ref=e279]: Chennai Buses
+              - paragraph [ref=e280]:
+                - paragraph [ref=e281]:
+                  - text: "To:"
+                  - link "Coimbatore" [ref=e282] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chennai-to-coimbatore-bus-tickets/
+                  - text: ","
+                  - link "Pondicherry" [ref=e283] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chennai-to-pondicherry-bus-tickets/
+                  - text: ","
+                  - link "Bangalore" [ref=e284] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chennai-to-bangalore-bus-tickets/
+                  - text: ","
+                  - link "Hyderabad" [ref=e285] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chennai-to-hyderabad-bus-tickets/
+          - listitem [ref=e286]:
+            - generic [ref=e293]:
+              - paragraph [ref=e294]:
+                - paragraph [ref=e295]: Bangalore Buses
+              - paragraph [ref=e296]:
+                - paragraph [ref=e297]:
+                  - text: "To:"
+                  - link "Mumbai" [ref=e298] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/bangalore-to-mumbai-bus-tickets/
+                  - text: ","
+                  - link "Hyderabad" [ref=e299] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/bangalore-to-hyderabad-bus-tickets/
+                  - text: ","
+                  - link "Chennai" [ref=e300] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/bangalore-to-chennai-bus-tickets/
+                  - text: ","
+                  - link "Goa" [ref=e301] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/bangalore-to-goa-bus-tickets/
+          - listitem [ref=e302]:
+            - generic [ref=e309]:
+              - paragraph [ref=e310]:
+                - paragraph [ref=e311]: Hyderabad Buses
+              - paragraph [ref=e312]:
+                - paragraph [ref=e313]:
+                  - text: "To:"
+                  - link "Mumbai" [ref=e314] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/hyderabad-to-mumbai-bus-tickets/
+                  - text: ","
+                  - link "Chennai" [ref=e315] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/hyderabad-to-chennai-bus-tickets/
+                  - text: ","
+                  - link "Bangalore" [ref=e316] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/hyderabad-to-bangalore-bus-tickets/
+                  - text: ","
+                  - link "Goa" [ref=e317] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/hyderabad-to-goa-bus-tickets/
+          - listitem [ref=e318]:
+            - generic [ref=e325]:
+              - paragraph [ref=e326]:
+                - paragraph [ref=e327]: Pune Buses
+              - paragraph [ref=e328]:
+                - paragraph [ref=e329]:
+                  - text: "To:"
+                  - link "Mumbai" [ref=e330] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/pune-to-mumbai-bus-tickets/
+                  - text: ","
+                  - link "Shirdi" [ref=e331] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/pune-to-shirdi-bus-tickets/
+                  - text: ","
+                  - link "Bangalore" [ref=e332] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/pune-to-bangalore-bus-tickets/
+                  - text: ","
+                  - link "Goa" [ref=e333] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/pune-to-goa-bus-tickets/
+          - listitem [ref=e334]:
+            - generic [ref=e341]:
+              - paragraph [ref=e342]:
+                - paragraph [ref=e343]: Kolkata Buses
+              - paragraph [ref=e344]:
+                - paragraph [ref=e345]:
+                  - text: "To:"
+                  - link "Digha" [ref=e346] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/kolkata-to-digha-bus-tickets/
+                  - text: ","
+                  - link "Siliguri" [ref=e347] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/kolkata-to-siliguri-bus-tickets/
+                  - text: ","
+                  - link "Durgapur" [ref=e348] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/kolkata-to-durgapur-bus-tickets/
+                  - text: ","
+                  - link "Asansol" [ref=e349] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/kolkata-to-asansol-bus-tickets/
+          - listitem [ref=e350]:
+            - generic [ref=e357]:
+              - paragraph [ref=e358]:
+                - paragraph [ref=e359]: Chandigarh Buses
+              - paragraph [ref=e360]:
+                - paragraph [ref=e361]:
+                  - text: "To:"
+                  - link "Manali" [ref=e362] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chandigarh-to-manali-bus-tickets/
+                  - text: ","
+                  - link "Delhi" [ref=e363] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chandigarh-to-delhi-bus-tickets/
+                  - text: ","
+                  - link "Shimla" [ref=e364] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chandigarh-to-shimla-bus-tickets/
+                  - text: ","
+                  - link "Dehradun" [ref=e365] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/chandigarh-to-dehradun-bus-tickets/
+          - listitem [ref=e366]:
+            - generic [ref=e373]:
+              - paragraph [ref=e374]:
+                - paragraph [ref=e375]: Coimbatore Buses
+              - paragraph [ref=e376]:
+                - paragraph [ref=e377]:
+                  - text: "To:"
+                  - link "Chennai" [ref=e378] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/coimbatore-to-chennai-bus-tickets/
+                  - text: ","
+                  - link "Ooty" [ref=e379] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/coimbatore-to-ooty-bus-tickets/
+                  - text: ","
+                  - link "Bangalore" [ref=e380] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/coimbatore-to-bangalore-bus-tickets/
+                  - text: ","
+                  - link "Mysore" [ref=e381] [cursor=pointer]:
+                    - /url: https://www.goibibo.com/bus/coimbatore-to-mysore-bus-tickets/
+      - generic [ref=e382]:
+        - paragraph [ref=e383]:
+          - heading "Popular Bus Operators" [level=3] [ref=e384]
+        - paragraph [ref=e387]:
+          - link "APSRTC" [ref=e388] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/apsrtc-andhra-pradesh-state-road-transport-corporation-bus-booking/
+          - text: "|"
+          - link "GSRTC" [ref=e389] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/gsrtc-gujarat-state-road-transport-corporation-bus-booking/
+          - text: "|"
+          - link "UPSRTC" [ref=e390] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/upsrtc-uttar-pradesh-state-road-transport-corporation-bus-booking/
+          - text: "|"
+          - link "MSRTC" [ref=e391] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/msrtc-maharastra-state-road-transport-corporation-bus-booking/
+          - text: "|"
+          - link "HRTC" [ref=e392] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/himachal-road-transport-corporation-hrtc-bus-booking/
+          - text: "|"
+          - link "UTC" [ref=e393] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/utc-uttarakhand-transport-corporation-bus-booking/
+          - text: "|"
+          - link "PRTC-PEPSU" [ref=e394] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/prtc-pepsu-road-transport-corporation-patiala-bus-booking/
+          - text: "|"
+          - link "OSRTC" [ref=e395] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/osrtc-odisha-state-road-transport-corporation-bus-booking/
+          - text: "|"
+          - link "VRL Travles" [ref=e396] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/vrl-travels-bus-booking/
+          - text: "|"
+          - link "SRS Travles" [ref=e397] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/srs-travels-bus-booking/
+          - text: "|"
+          - link "Chartered Buses" [ref=e398] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/chartered-bus-bus-booking/
+          - text: "|"
+          - link "Indo Canadian Buses" [ref=e399] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/indo-canadian-tpt-co-bus-booking/
+          - text: "|"
+          - link "Kallada Travels" [ref=e400] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/kallada-travels-suresh-kallada-bus-booking/
+          - text: "|"
+          - link "KPN Travles" [ref=e401] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/kpn-bus-booking/
+          - text: "|"
+          - link "Shatabdi Travles" [ref=e402] [cursor=pointer]:
+            - /url: https://www.goibibo.com/bus/shatabdi-travels-bus-booking/
+      - generic [ref=e403]:
+        - generic [ref=e404]:
+          - heading "Online Bus booking on Goibibo" [level=3] [ref=e405]
+          - paragraph [ref=e406]:
+            - text: Travellers love exploring India by road. The spellbinding landscapes provide a deeper insight into the culture and beauty of India. Unlike flights, travelling by road is much more intimate. That's why buses are among the most preferred ways among travellers to explore India. Moreover, countless Indians make their
+            - strong [ref=e407]: bus booking
+            - text: everyday to travel to other states. Besides private operators, you will also find that Indian states have their own bus services. You can find buses running from one city to another throughout the day. So, an extensive network of buses is connecting the different parts of the country and offering an affordable and easier way of travelling.
+          - paragraph [ref=e408]:
+            - text: Choosing the right online platform for
+            - strong [ref=e409]: bus booking
+            - text: is as important as choosing the right traveling partner for your trip. Goibibo is one the India's biggest and most trusted
+            - strong [ref=e410]: bus booking
+            - text: online platforms. You can make your
+            - strong [ref=e411]: bus booking
+            - text: on Goibibo and travel to your preferred destination.
+          - paragraph [ref=e412]:
+            - text: If you are confused about how to
+            - strong [ref=e413]: book bus online,
+            - text: Goibibo can help you with that. Goibibo's user-friendly interface helps you to do your
+            - strong [ref=e414]: bus booking
+            - text: from the comfort of your home. You can easily navigate through their website and app and book a bus ticket without any hassle.
+          - paragraph [ref=e415]: You can find all the required information regarding the buses, their prices and the bus routes on the official website and mobile app of Goibibo. Moreover, you can also check out bus images, read the reviews of the bus operators, take a look at the ratings of the bus operators, as well as know about all the amenities you will get while making your booking.
+          - heading "Why choose Goibibo for Bus ticket booking?" [level=3] [ref=e416]
+          - paragraph [ref=e417]:
+            - text: People used to stand in long queues and had to wait for hours to book their buses. But with Goibibo, things are not the same anymore. The
+            - strong [ref=e418]: bus ticket booking
+            - text: system has been made quite easy, as you can make your bookings on Goibibo within a few minutes.
+          - paragraph [ref=e419]: On Goibibo, you can get all the required information such as the bus routes taken, the stoppages along the way, dropping and boarding points, and even an itinerary of places you can visit on your trip. Goibibo also updates the customers with the regular status of the buses along with the kind of amenities that would be provided on the way by the bus operators.
+          - paragraph [ref=e420]: You can take a look at the wide variety of options on Goibibo as you can find top-rated bus operators listed on the portal. Moreover, customers also have the option to select the seats of their choice.
+          - paragraph [ref=e421]
+          - heading "Online Bus booking services by Goibibo" [level=3] [ref=e422]
+          - paragraph [ref=e423]:
+            - text: Goibibo is a one-stop destination for
+            - strong [ref=e424]: online booking bus
+            - text: .
+            - strong [ref=e425]: Bus booking
+            - text: can be done from anywhere and Goibibo ensures that your bus journey is a smooth one.
+          - paragraph [ref=e426]: While making an online bus reservation, you might come up with a lot of questions. Keeping that in mind, we are providing some important information here that will help you in making your bus ticket booking more effectively.
+          - list [ref=e427]:
+            - listitem [ref=e428]:
+              - strong [ref=e429]: "E-Tickets:"
+              - text: Goibibo provides e-tickets to passengers. When you make an online booking, an e-ticket is generated which is sent to your registered email ID and phone number. All you have to do is show that e-ticket in order to board your bus. Although, to have a stress-free journey, it is always advisable to carry the print of your e-tickets.
+            - listitem [ref=e430]:
+              - strong [ref=e431]: "Refunds:"
+              - text: If you book bus online on Goibibo and for some reason, either you have to cancel your trip or the bus trip was cancelled by the bus provider, then the refund process is initiated. Though, please note that if you are cancelling your trip at the last moment, then you will not be eligible for a refund.
+            - listitem [ref=e432]:
+              - strong [ref=e433]: "Partial Cancellation:"
+              - text: Not only
+              - strong [ref=e434]: booking bus ticket
+              - text: ", but doing partial cancellation is also extremely easy on Goibibo. Please note that only selected operators offer partial cancellation."
+            - listitem [ref=e435]:
+              - strong [ref=e436]: "Cancel Booked Tickets:"
+              - text: Steps to cancel your booked ticket are easy to follow. All you have to do is to go to the cancel tab on Goibibo's home page and put in the necessary details such as your booking ID and ticket number. After selecting the ticket, simply click on the cancel button.
+          - paragraph [ref=e437]:
+            - strong [ref=e438]
+          - heading "Book at cheapest online fares" [level=3] [ref=e439]
+          - paragraph [ref=e440]: "On Goibibo, you can book your bus tickets at affordable rates. Though you must keep in mind that the bus fares depend on various factors such as the bus operator selected, the route taken by the bus, the distance between the city of origin and the destination, amenities provided by the bus operator as well as the date and time of the journey. A wide range of buses are available for customers to choose from. Below, we are mentioning the different types of buses listed on Goibibo:"
+          - list [ref=e441]:
+            - listitem [ref=e442]: Volvo AC buses
+            - listitem [ref=e443]: AC buses
+            - listitem [ref=e444]: Non AC buses
+            - listitem [ref=e445]: Mercedes buses
+            - listitem [ref=e446]: Non-Mercedes buses
+            - listitem [ref=e447]: Seater buses
+            - listitem [ref=e448]: Sleeper buses
+            - listitem [ref=e449]: Luxury
+          - paragraph [ref=e450]
+          - heading "Boarding and Dropping points" [level=3] [ref=e451]
+          - paragraph [ref=e452]: In order to make your journey as smooth and hassle-free as possible, Goibibo clearly mentions the boarding and dropping points for the route you select. Goibibo consistently offers all the updated information regarding the boarding and dropping points so that you can reach your point on time.
+          - paragraph [ref=e453]:
+            - text: Passengers who
+            - strong [ref=e454]: book bus ticket
+            - text: with Goibibo also get the location of the boarding point along with their e-ticket in order to avoid any confusion during the time of departure. It is suggested that you should reach the boarding point at least 30 minutes before the departure of the bus. Moreover, a passenger has to pay no extra charges other than their bus ticket fare.
+          - paragraph [ref=e455]:
+            - text: Goibibo also informs the passengers about all stoppages that would come along the way so that you can choose a route which is apt for you. While making your
+            - strong [ref=e456]: online bus booking
+            - text: ", you will be required to fill the city of origin and destination so that all the boarding and dropping points related to those locations can be generated for you."
+          - paragraph [ref=e457]
+          - heading "How to book Bus ticket on Goibibo?" [level=3] [ref=e458]
+          - paragraph [ref=e459]:
+            - text: It is really easy to book bus tickets on the Goibibo portal, all thanks to their easy-to-use user interface. It is quite easy to find all the services on one click on the official website and mobile app of Goibibo. There are some simple steps that you have to follow for making your
+            - strong [ref=e460]: bus booking
+            - text: ":"
+          - paragraph [ref=e461]:
+            - strong [ref=e462]: Step 1
+            - text: ": Visit the mobile app or Goibibo website and go to the bus section in order to make your"
+            - strong [ref=e463]: bus booking
+            - text: .
+          - paragraph [ref=e464]:
+            - strong [ref=e465]: "Step 2:"
+            - text: Fill in important details such as your city of origin, your destination and set the journey date of your preference.
+          - paragraph [ref=e466]:
+            - strong [ref=e467]: "Step 3:"
+            - text: You will be taken to the next page where you can take a look at all the bus operators available on the Goibibo portal.
+          - paragraph [ref=e468]:
+            - strong [ref=e469]: "Step 4:"
+            - text: Now, you can filter the search by boarding and dropping points, type of bus, timings of the bus, bus operators, and much more.
+          - paragraph [ref=e470]:
+            - strong [ref=e471]: "Step 5:"
+            - text: After bus selection, it's time to select a seat of your choice.
+          - paragraph [ref=e472]:
+            - strong [ref=e473]: "Step 6:"
+            - text: You have to enter your personal details such as your name, email ID and phone number in order to complete the
+            - strong [ref=e474]: online bus reservation
+            - text: on the confirmation page. Please note that it is mandatory to share your phone number as you will receive the confirmation message as well as your e-ticket on the registered mobile number. Instead of carrying your printouts, you can simply show your e-ticket and board the bus.
+          - paragraph [ref=e475]:
+            - strong [ref=e476]: "Step 7:"
+            - text: After the confirmation of details, it's time to pay the final amount and get your e-ticket. Do not forget to check out the promo codes and offers available and redeem GoCash.
+          - paragraph [ref=e477]: Considering the number of bus operators listed on Goibibo, you can get the services from anywhere in India. Whether you wish to travel to popular cities such as Delhi, Mumbai, Chennai and Kolkata or explore the offbeat locations of the country such as Spiti, Puducherry, Chamba and Itanagar, you can board a bus and reach your destination. In fact, the bus service offered on Goibibo is among the cheapest ways of travelling across India.
+          - paragraph [ref=e478]
+          - heading "Payments modes for Online Bus booking" [level=3] [ref=e479]
+          - paragraph [ref=e480]: "After you have filled in all the details, you have to choose your preferred payment method. Goibibo has made the process of payment quite easy for its users. Below, you can find some of the payment options available on Goibibo:"
+          - list [ref=e481]:
+            - listitem [ref=e482]: Credit cards
+            - listitem [ref=e483]: Visa
+            - listitem [ref=e484]: Master card
+            - listitem [ref=e485]: Debit cards
+            - listitem [ref=e486]: Netbanking
+            - listitem [ref=e487]: E-wallets
+            - listitem [ref=e488]: Maestro card
+            - listitem [ref=e489]: EMI
+          - paragraph [ref=e490]: You can also get exciting discounts on Goibibo. On the website, you can take a look at all the ongoing offers as well as coupons available. The exclusive offers from banks, promo codes, and different discounts can be applied in order to reduce the cost of travel. If you are eligible, you can also apply for concessions. Some bus operators on Goibibo provide concessions to children, differently-abled individuals, school children, senior citizens, and government servants.
+          - paragraph [ref=e491]: Goibibo's offers make sure that your travel cost is less while you'd still get top-rated bus operators for your journey. Moreover, there are zero hidden charges from the beginning to the end of the journey.
+          - paragraph [ref=e492]
+          - heading "Hassle free Bus Reservation Experience with GoIbibo" [level=3] [ref=e493]
+          - paragraph [ref=e494]: A comfortable bus journey makes your travel experience smoother and more efficient. However, it is the process of making online bus reservations that often makes you pull out your hair due to frustration.
+          - paragraph [ref=e495]: The next time you search ‘bus near me’ on Google, do not be overwhelmed with the search results and head straight to GoIbibo where you can find affordable and reliable bus options to take you on a journey that you will remember for a lifetime.
+          - 'heading "Bus Travels Near Me: Find the Perfect Bus Options on GoIbibo" [level=3] [ref=e496]'
+          - paragraph [ref=e497]: Is there any comfortable bus near me with all the facilities I need? This is what plenty of travellers think when deciding to go on a holiday.
+          - paragraph [ref=e498]: Whether you’d like to opt for a lavish experience in a Volvo bus, a relaxing overnight trip on a sleeper bus or would prefer budget travel in an ordinary bus with no air conditioning, GoIbibo offers tourist bus booking options to suit your unique needs.
+          - paragraph [ref=e499]: You can also take a look at various amenities offered while making a traveller bus booking on GoIbibo, ranging from charging points and lights to fans and curtains.
+          - paragraph [ref=e500]: Once you have narrowed down your requirements and budget, you can make your bus ticket reservation seamlessly on our platform. So, the next time you search ‘bus booking near me’, GoIbibo should be your go-to option.
+          - heading "Book Your Bus Ticket Online With Ease" [level=3] [ref=e501]
+          - paragraph [ref=e502]: "You might wonder: How can I find the best bus service near me? The first thing that might pop up in your head is an offline ticket counter. However, think again!"
+          - paragraph [ref=e503]: GoIbibo offers a hassle-free interface so that you can skip the long queues and complete the online bus ticketing process with a few steps. Simply put in your boarding point and drop-off destination along with your travel date.
+          - paragraph [ref=e504]: Take a look at the buses running on your preferred route along with the price before making your bus online reservation. Moreover, you can select a seat after taking a look at the visual representation of the bus.
+          - paragraph [ref=e505]: You can also keep an eye on the ‘Primo’ tag given to certain buses known for their excellent amenities and top-rated operators, promising a relaxing journey through the vibrant Indian landscape once you have booked your online bus tickets.
+          - paragraph [ref=e506]: Whether you choose our website or our bus ticket booking app, be assured that you can enjoy the perks of any ongoing offers or exciting discounts as per their validity.
+          - heading "Book Online Bus Tickets With Expert Support" [level=3] [ref=e507]
+          - paragraph [ref=e508]: "This is one of the most common questions among travellers: Can I make a reliable and safe bus ticket booking near me? Or if you are the kind of traveller who is constantly on the go, you might think: Is there any bus near me now that can be quickly booked?"
+          - paragraph [ref=e509]: GoIbibo offers dedicated customer support, resolving any queries you might have regarding our online bus ticketing process.
+          - paragraph [ref=e510]: Once you have made your bus reservation online, you can also access your e-ticket via e-mail, WhatsApp and GoIbibo app.
+          - paragraph [ref=e511]: It’s time to book your bus ticket online, pack your bags and let wanderlust take over as you head to a new destination.
+          - heading [level=3] [ref=e512]:
+            - strong [ref=e513]: Find best Bus operators on Goibibo
+          - paragraph [ref=e514]: Goibibo constantly updates its popular bus operators section for the ease of customers. On opening the popular bus operators section, you can check the details of each bus on your own. You can check the routes on which it operates, how much time it takes to reach from one spot to another along with the buses photos. And of course, you can also take a look at the duration of halts throughout the journey.
+          - paragraph [ref=e515]: "The popular bus operators section also gives an advantage to the customers as they can get to know about the amenities provided beforehand. Since you can read all the reviews and find the top-rated operators, you don't have to stress about a bad experience. The ratings help you to select an operator that will suit your requirements and make your journey more comfortable. Below, we are mentioning some of the basic amenities provided by the bus operators:"
+          - list [ref=e516]:
+            - listitem [ref=e517]: Clean buses
+            - listitem [ref=e518]: Movies and songs for entertainment
+            - listitem [ref=e519]: Water bottles
+            - listitem [ref=e520]: Snacks
+            - listitem [ref=e521]: Hands sanitizer
+            - listitem [ref=e522]: Wet napkins
+            - listitem [ref=e523]: Disposable seat covers
+          - paragraph [ref=e524]: These amenities are available in almost all the buses listed on Goibibo. But a comparison can also be made between different bus operators before booking bus tickets.
+          - paragraph [ref=e525]: Non-AC buses are cheaper than Volvo or AC buses. So, the amenities offered in buses differ depending on their type. For example, you will get a charging point in Volvo but no such facility is offered in ordinary buses. You will also get personal fans and reading lights in Volvo. Although toilet facilities are not available inside most of the buses, there will be plenty of stoppages at different restaurants where you can freshen up. So, depending on your budget, you can choose a bus that meets your requirements. Especially if you are on a longer journey, a comfortable mode of transport is extremely important.
+          - paragraph [ref=e526]
+          - heading [level=3] [ref=e527]:
+            - strong [ref=e528]: Goibibo ensures a safe journey
+          - paragraph [ref=e529]: You can be assured that you can enjoy a safe journey if you book your bus tickets on Goibibo. Due to the current Covid-19 situation, all the hygiene measures are being followed thoroughly. The temperature of the passengers and drivers are checked before the journey. Moreover, regular bus sanitization, seat sanitization, and floor sanitization are happening to ensure maximum safety of the passengers. It is also mandatory for drivers and passengers to wear their masks. The staff also wears their hand gloves while providing refreshments to the passengers. Bus operators are not providing blankets during this period due to safety reasons.
+          - paragraph [ref=e530]: Goibibo is working with only those bus operators who are concentrating on maintaining a well-sanitized environment inside the bus. Moreover, Goibibo has also provided a gosafe icon to those bus operators who are following the safety protocols and guidelines.
+          - paragraph [ref=e531]: For Goibibo, the safety of passengers is the topmost priority. That's why, all the necessary actions are being taken for each bus ride. Moreover, if you face any issues while making your booking, you can easily connect with the 24/7 customer support service of Goibibo and resolve all your queries.
+        - generic [ref=e532] [cursor=pointer]: Read More
+      - generic [ref=e533]:
+        - heading "Bus Booking FAQ" [level=3] [ref=e534]
+        - list [ref=e536]:
+          - listitem [ref=e537]:
+            - paragraph [ref=e539]:
+              - strong [ref=e540]: What are the advantages of online bus booking?
+            - generic [ref=e543]:
+              - paragraph [ref=e544]: There are many advantages of online bus ticket booking.
+              - list [ref=e545]:
+                - listitem [ref=e546]: You can choose your preferred seats.
+                - listitem [ref=e547]: Online bus ticket booking keeps you away from the long queues of the offline ticket counters.
+                - listitem [ref=e548]: You can view plenty of buses and choose an appropriate bus for your travel considering the amenities, reviews, ratings and bus images available.
+                - listitem [ref=e549]: You can choose the preferred bus type (Volvo Bus, AC or Non AC) and also pickup and dropping point and timings.
+                - listitem [ref=e550]: Your tickets can be booked at a reasonable price with the ongoing bank and e-wallet discounts.
+          - listitem [ref=e551]:
+            - paragraph [ref=e553]:
+              - strong [ref=e554]: Can we book state road transport corporation buses from Goibibo?
+            - paragraph [ref=e558]: Yes, almost all fleets of state road transport corporation buses can be booked from Goibibo. For example, Deluxe AC and Non Ac buses and Volvo bus booking.
+          - listitem [ref=e559]:
+            - paragraph [ref=e561]:
+              - strong [ref=e562]: Is it compulsory to carry the printout of the ticket to board the bus?
+            - paragraph [ref=e566]: The bus operators validate e-tickets received on your e-mail, Whatsapp or available on the Goibibo app. But, it is advisable to carry the e-ticket's print out to be on a safer side for a hassle-free travel experience.
+          - listitem [ref=e567]:
+            - paragraph [ref=e569]:
+              - strong [ref=e570]: What if I miss the bus? Will I get a refund?
+            - paragraph [ref=e574]: Refund will not be initiated if you miss the bus. A refund is initiated in case of bus operator cancels the bus and have not provided any other bus as an alternate option. Please note that Goibibo will not be liable for refund as it can be permitted only by the bus operators.
+          - listitem [ref=e575]:
+            - paragraph [ref=e577]:
+              - strong [ref=e578]: How to book bus tickets online through Goibibo?
+            - generic [ref=e581]:
+              - paragraph [ref=e582]: Browse the Goibibo website or mobile app, go to the Bus section, enter the to and from city name and the journey date. The results displayed will bring forth various bus options. You can apply filters as per your travel preferences, like bus timings, boarding or dropping points, bus operators, bus type (Volvo Bus, AC or Non AC Bus). After deciding the bus, you can also select the seat as per your choice. After selecting the seat you must select the pickup and dropping point before confirming the booking.
+              - paragraph [ref=e583]: Enter the traveller detail on the booking confirmation page. You can also check the current offers and promo codes available on the booking and also redeem GoCash if any. You can protect your journey with Travel Insurance policy. After confirming all the details pay the final amount through payment options like Credit/Debit cards, Netbanking or e-Wallets.
+          - listitem [ref=e584]:
+            - paragraph [ref=e586]:
+              - strong [ref=e587]: Where can I check current offers on online bus booking via Goibibo?
+            - paragraph [ref=e591]: The exciting discounts and offers come with validity, hence, you must check the current offers before booking bus tickets. The exclusive bank offers, promo codes and discounts are displayed on the bus page of the website and Bus section on the Goibibo app.
+    - generic [ref=e594]:
+      - generic:
+        - generic [ref=e595]:
+          - generic [ref=e596]:
+            - paragraph [ref=e597]: Follow Us
+            - generic [ref=e598]:
+              - link "" [ref=e599] [cursor=pointer]:
+                - /url: http://www.facebook.com/goibibo
+              - link "" [ref=e601] [cursor=pointer]:
+                - /url: http://twitter.com/goibibo
+              - link "" [ref=e603] [cursor=pointer]:
+                - /url: http://www.youtube.com/user/goibibo
+              - link "Google Plus" [ref=e605] [cursor=pointer]:
+                - /url: https://plus.google.com/+goibibo/
+          - generic [ref=e606]:
+            - paragraph [ref=e607]: Book Tickets faster. Download our mobile Apps
+            - generic [ref=e608]:
+              - link [ref=e609] [cursor=pointer]:
+                - /url: http://app.appsflyer.com/com.goibibo?pid=mobile_site&c=m_header
+              - link [ref=e610] [cursor=pointer]:
+                - /url: https://itunes.apple.com/in/app/goibibo-flight-bus-hotel-booking/id631927169?mt=8
+              - link [ref=e611] [cursor=pointer]:
+                - /url: http://www.windowsphone.com/en-in/store/app/goibibo/6f16a6ec-3b7e-4782-9f74-57f75a4cc1a3
+        - generic [ref=e621]:
+          - link [ref=e622] [cursor=pointer]:
+            - /url: http://www.goibibo.com/
+          - link [ref=e623] [cursor=pointer]:
+            - /url: http://www.redbus.in/bus-tickets/
+  - status [ref=e624]
